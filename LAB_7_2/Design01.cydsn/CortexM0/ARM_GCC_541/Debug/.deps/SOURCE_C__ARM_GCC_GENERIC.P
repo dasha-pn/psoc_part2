@@ -1,0 +1,70 @@
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/CortexM0/ARM_GCC_541/Debug/main.o : D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/BUZZER.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/BUZZER_aliases.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/CyDMA.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/CyFlash.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/CyLFClk.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/CyLib.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/DHT.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/DHT_aliases.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_BOOT.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_PINS.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_PVT.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_SCBCLK.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_SPI_UART.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_SPI_UART_PVT.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_rx.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_rx_aliases.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_tx.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_tx_aliases.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cmsis_armcc.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cmsis_compiler.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cmsis_gcc.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/core_cm0.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/core_cm0_psoc4.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cyPm.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cy_em_eeprom.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cydevice_trm.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cydisabledsheets.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cyfitter.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cyfitter_cfg.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cypins.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cytypes.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/project.h D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/main.c 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/BUZZER.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/BUZZER_aliases.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/CyDMA.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/CyFlash.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/CyLFClk.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/CyLib.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/DHT.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/DHT_aliases.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_BOOT.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_PINS.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_PVT.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_SCBCLK.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_SPI_UART.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_SPI_UART_PVT.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_rx.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_rx_aliases.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_tx.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/UART_tx_aliases.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cmsis_armcc.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cmsis_compiler.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cmsis_gcc.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/core_cm0.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/core_cm0_psoc4.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cyPm.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cy_em_eeprom.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cydevice_trm.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cydisabledsheets.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cyfitter.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cyfitter_cfg.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cypins.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/cytypes.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/Generated_Source/PSoC4/project.h : 
+
+D:/UCU/POC/PSoC_Projects_Embedded/PSoC_LAB2/LAB2_Sensors/Design01.cydsn/main.c : 
+

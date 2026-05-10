@@ -1,0 +1,829 @@
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 1
+
+
+   1              		.syntax unified
+   2              		.cpu cortex-m0
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 1
+  11              		.eabi_attribute 34, 0
+  12              		.eabi_attribute 18, 4
+  13              		.thumb
+  14              		.syntax unified
+  15              		.file	"i2c.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.section	.text.GYRO_READ_REG,"ax",%progbits
+  20              		.align	2
+  21              		.global	GYRO_READ_REG
+  22              		.code	16
+  23              		.thumb_func
+  24              		.type	GYRO_READ_REG, %function
+  25              	GYRO_READ_REG:
+  26              	.LFB35:
+  27              		.file 1 "i2c.c"
+   1:i2c.c         **** /* ========================================
+   2:i2c.c         ****  *
+   3:i2c.c         ****  * Copyright YOUR COMPANY, THE YEAR
+   4:i2c.c         ****  * All Rights Reserved
+   5:i2c.c         ****  * UNPUBLISHED, LICENSED SOFTWARE.
+   6:i2c.c         ****  *
+   7:i2c.c         ****  * CONFIDENTIAL AND PROPRIETARY INFORMATION
+   8:i2c.c         ****  * WHICH IS THE PROPERTY OF your company.
+   9:i2c.c         ****  *
+  10:i2c.c         ****  * ========================================
+  11:i2c.c         **** */
+  12:i2c.c         **** 
+  13:i2c.c         **** #include <i2c.h>
+  14:i2c.c         **** #include <project.h>
+  15:i2c.c         **** 
+  16:i2c.c         **** /*
+  17:i2c.c         **** int16_t GYRO_READ_XOUT(uint8_t reg)
+  18:i2c.c         **** {
+  19:i2c.c         ****     uint8_t WriteBuff[1] = {0};
+  20:i2c.c         ****     WriteBuff[0] = reg;
+  21:i2c.c         ****     uint8_t ReadBuff[2] = {0, 0};
+  22:i2c.c         **** 
+  23:i2c.c         ****     I2C_MS_I2CMasterWriteBuf(GYRO_ADDR_LOW, (uint8_t *)WriteBuff, 1, I2C_MS_I2C_MODE_NO_STOP);
+  24:i2c.c         ****     
+  25:i2c.c         ****     while((I2C_MS_I2CMasterStatus() & I2C_MS_I2C_MSTAT_WR_CMPLT) == 0) {}
+  26:i2c.c         **** 
+  27:i2c.c         ****     I2C_MS_I2CMasterReadBuf(GYRO_ADDR_LOW, (uint8_t *)ReadBuff, 2, I2C_MS_I2C_MODE_REPEAT_START);
+  28:i2c.c         ****     
+  29:i2c.c         ****     while((I2C_MS_I2CMasterStatus() & I2C_MS_I2C_MSTAT_RD_CMPLT) == 0) {}
+  30:i2c.c         **** 
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 2
+
+
+  31:i2c.c         ****     int16_t result = (int16_t)((ReadBuff[0] << 8) | ReadBuff[1]);
+  32:i2c.c         **** 
+  33:i2c.c         ****     return result;
+  34:i2c.c         **** }
+  35:i2c.c         **** */
+  36:i2c.c         **** 
+  37:i2c.c         **** int8_t GYRO_READ_REG(uint8_t reg)
+  38:i2c.c         **** {
+  28              		.loc 1 38 0
+  29              		.cfi_startproc
+  30              		@ args = 0, pretend = 0, frame = 8
+  31              		@ frame_needed = 0, uses_anonymous_args = 0
+  32              	.LVL0:
+  33 0000 00B5     		push	{lr}
+  34              		.cfi_def_cfa_offset 4
+  35              		.cfi_offset 14, -4
+  36 0002 83B0     		sub	sp, sp, #12
+  37              		.cfi_def_cfa_offset 16
+  39:i2c.c         ****     uint8_t WriteBuff[1] = {0};
+  38              		.loc 1 39 0
+  39 0004 01A9     		add	r1, sp, #4
+  40:i2c.c         ****     WriteBuff[0] = reg;
+  40              		.loc 1 40 0
+  41 0006 0870     		strb	r0, [r1]
+  41:i2c.c         ****     uint8_t ReadBuff[1] = {0};
+  42              		.loc 1 41 0
+  43 0008 0023     		movs	r3, #0
+  44 000a 6A46     		mov	r2, sp
+  45 000c 1370     		strb	r3, [r2]
+  42:i2c.c         **** 
+  43:i2c.c         ****     I2C_MS_I2CMasterWriteBuf(GYRO_ADDR_LOW, (uint8_t *)WriteBuff, 1, I2C_MS_I2C_MODE_NO_STOP);
+  46              		.loc 1 43 0
+  47 000e 0233     		adds	r3, r3, #2
+  48 0010 0122     		movs	r2, #1
+  49 0012 6820     		movs	r0, #104
+  50              	.LVL1:
+  51 0014 FFF7FEFF 		bl	I2C_MS_I2CMasterWriteBuf
+  52              	.LVL2:
+  53              	.L2:
+  44:i2c.c         ****     
+  45:i2c.c         ****     while((I2C_MS_I2CMasterStatus() & I2C_MS_I2C_MSTAT_WR_CMPLT) == 0) {}
+  54              		.loc 1 45 0 discriminator 1
+  55 0018 FFF7FEFF 		bl	I2C_MS_I2CMasterStatus
+  56              	.LVL3:
+  57 001c 8307     		lsls	r3, r0, #30
+  58 001e FBD5     		bpl	.L2
+  46:i2c.c         ****     
+  47:i2c.c         ****     
+  48:i2c.c         ****     if ((I2C_MS_I2CMasterStatus() & I2C_MS_I2C_MSTAT_ERR_XFER) != 0)
+  59              		.loc 1 48 0
+  60 0020 FFF7FEFF 		bl	I2C_MS_I2CMasterStatus
+  61              	.LVL4:
+  62 0024 8305     		lsls	r3, r0, #22
+  63 0026 02D5     		bpl	.L3
+  49:i2c.c         ****     {
+  50:i2c.c         ****         UART_TERM_UartPutString("I2C NACK. Connection Failed\t");
+  64              		.loc 1 50 0
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 3
+
+
+  65 0028 0848     		ldr	r0, .L5
+  66 002a FFF7FEFF 		bl	UART_TERM_UartPutString
+  67              	.LVL5:
+  68              	.L3:
+  51:i2c.c         ****     }
+  52:i2c.c         **** 
+  53:i2c.c         ****     I2C_MS_I2CMasterReadBuf(GYRO_ADDR_LOW, (uint8_t *)ReadBuff, 1, I2C_MS_I2C_MODE_REPEAT_START);
+  69              		.loc 1 53 0
+  70 002e 0123     		movs	r3, #1
+  71 0030 0122     		movs	r2, #1
+  72 0032 6946     		mov	r1, sp
+  73 0034 6820     		movs	r0, #104
+  74 0036 FFF7FEFF 		bl	I2C_MS_I2CMasterReadBuf
+  75              	.LVL6:
+  76              	.L4:
+  54:i2c.c         ****     
+  55:i2c.c         ****     while((I2C_MS_I2CMasterStatus() & I2C_MS_I2C_MSTAT_RD_CMPLT) == 0) {}
+  77              		.loc 1 55 0 discriminator 1
+  78 003a FFF7FEFF 		bl	I2C_MS_I2CMasterStatus
+  79              	.LVL7:
+  80 003e C307     		lsls	r3, r0, #31
+  81 0040 FBD5     		bpl	.L4
+  56:i2c.c         **** 
+  57:i2c.c         ****     return ReadBuff[0];
+  82              		.loc 1 57 0
+  83 0042 6B46     		mov	r3, sp
+  84 0044 0020     		movs	r0, #0
+  85 0046 1856     		ldrsb	r0, [r3, r0]
+  58:i2c.c         **** }
+  86              		.loc 1 58 0
+  87 0048 03B0     		add	sp, sp, #12
+  88              		@ sp needed
+  89 004a 00BD     		pop	{pc}
+  90              	.L6:
+  91              		.align	2
+  92              	.L5:
+  93 004c 00000000 		.word	.LC0
+  94              		.cfi_endproc
+  95              	.LFE35:
+  96              		.size	GYRO_READ_REG, .-GYRO_READ_REG
+  97              		.section	.rodata.str1.4,"aMS",%progbits,1
+  98              		.align	2
+  99              	.LC0:
+ 100 0000 49324320 		.ascii	"I2C NACK. Connection Failed\011\000"
+ 100      4E41434B 
+ 100      2E20436F 
+ 100      6E6E6563 
+ 100      74696F6E 
+ 101              		.text
+ 102              	.Letext0:
+ 103              		.file 2 "d:\\psoc\\psoc creator\\4.4\\psoc creator\\import\\gnu\\arm\\5.4.1\\arm-none-eabi\\includ
+ 104              		.file 3 "d:\\psoc\\psoc creator\\4.4\\psoc creator\\import\\gnu\\arm\\5.4.1\\arm-none-eabi\\includ
+ 105              		.file 4 "Generated_Source\\PSoC4/cytypes.h"
+ 106              		.file 5 "Generated_Source\\PSoC4/I2C_MS_I2C.h"
+ 107              		.file 6 "Generated_Source\\PSoC4/UART_TERM_SPI_UART.h"
+ 108              		.section	.debug_info,"",%progbits
+ 109              	.Ldebug_info0:
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 4
+
+
+ 110 0000 C2010000 		.4byte	0x1c2
+ 111 0004 0400     		.2byte	0x4
+ 112 0006 00000000 		.4byte	.Ldebug_abbrev0
+ 113 000a 04       		.byte	0x4
+ 114 000b 01       		.uleb128 0x1
+ 115 000c 32010000 		.4byte	.LASF25
+ 116 0010 0C       		.byte	0xc
+ 117 0011 E1000000 		.4byte	.LASF26
+ 118 0015 84000000 		.4byte	.LASF27
+ 119 0019 00000000 		.4byte	.Ldebug_ranges0+0
+ 120 001d 00000000 		.4byte	0
+ 121 0021 00000000 		.4byte	.Ldebug_line0
+ 122 0025 02       		.uleb128 0x2
+ 123 0026 1C020000 		.4byte	.LASF0
+ 124 002a 02       		.byte	0x2
+ 125 002b 1B       		.byte	0x1b
+ 126 002c 30000000 		.4byte	0x30
+ 127 0030 03       		.uleb128 0x3
+ 128 0031 01       		.byte	0x1
+ 129 0032 06       		.byte	0x6
+ 130 0033 25020000 		.4byte	.LASF2
+ 131 0037 02       		.uleb128 0x2
+ 132 0038 0E000000 		.4byte	.LASF1
+ 133 003c 02       		.byte	0x2
+ 134 003d 1D       		.byte	0x1d
+ 135 003e 42000000 		.4byte	0x42
+ 136 0042 03       		.uleb128 0x3
+ 137 0043 01       		.byte	0x1
+ 138 0044 08       		.byte	0x8
+ 139 0045 CC000000 		.4byte	.LASF3
+ 140 0049 03       		.uleb128 0x3
+ 141 004a 02       		.byte	0x2
+ 142 004b 05       		.byte	0x5
+ 143 004c 09020000 		.4byte	.LASF4
+ 144 0050 03       		.uleb128 0x3
+ 145 0051 02       		.byte	0x2
+ 146 0052 07       		.byte	0x7
+ 147 0053 71000000 		.4byte	.LASF5
+ 148 0057 03       		.uleb128 0x3
+ 149 0058 04       		.byte	0x4
+ 150 0059 05       		.byte	0x5
+ 151 005a 13020000 		.4byte	.LASF6
+ 152 005e 03       		.uleb128 0x3
+ 153 005f 04       		.byte	0x4
+ 154 0060 07       		.byte	0x7
+ 155 0061 5F000000 		.4byte	.LASF7
+ 156 0065 03       		.uleb128 0x3
+ 157 0066 08       		.byte	0x8
+ 158 0067 05       		.byte	0x5
+ 159 0068 DF010000 		.4byte	.LASF8
+ 160 006c 03       		.uleb128 0x3
+ 161 006d 08       		.byte	0x8
+ 162 006e 07       		.byte	0x7
+ 163 006f 13010000 		.4byte	.LASF9
+ 164 0073 04       		.uleb128 0x4
+ 165 0074 04       		.byte	0x4
+ 166 0075 05       		.byte	0x5
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 5
+
+
+ 167 0076 696E7400 		.ascii	"int\000"
+ 168 007a 03       		.uleb128 0x3
+ 169 007b 04       		.byte	0x4
+ 170 007c 07       		.byte	0x7
+ 171 007d 06010000 		.4byte	.LASF10
+ 172 0081 02       		.uleb128 0x2
+ 173 0082 39000000 		.4byte	.LASF11
+ 174 0086 03       		.byte	0x3
+ 175 0087 14       		.byte	0x14
+ 176 0088 25000000 		.4byte	0x25
+ 177 008c 02       		.uleb128 0x2
+ 178 008d 2A010000 		.4byte	.LASF12
+ 179 0091 03       		.byte	0x3
+ 180 0092 18       		.byte	0x18
+ 181 0093 37000000 		.4byte	0x37
+ 182 0097 05       		.uleb128 0x5
+ 183 0098 FF000000 		.4byte	.LASF13
+ 184 009c 04       		.byte	0x4
+ 185 009d FC01     		.2byte	0x1fc
+ 186 009f 50000000 		.4byte	0x50
+ 187 00a3 03       		.uleb128 0x3
+ 188 00a4 04       		.byte	0x4
+ 189 00a5 04       		.byte	0x4
+ 190 00a6 40000000 		.4byte	.LASF14
+ 191 00aa 03       		.uleb128 0x3
+ 192 00ab 08       		.byte	0x8
+ 193 00ac 04       		.byte	0x4
+ 194 00ad DA000000 		.4byte	.LASF15
+ 195 00b1 03       		.uleb128 0x3
+ 196 00b2 01       		.byte	0x1
+ 197 00b3 08       		.byte	0x8
+ 198 00b4 ED010000 		.4byte	.LASF16
+ 199 00b8 03       		.uleb128 0x3
+ 200 00b9 08       		.byte	0x8
+ 201 00ba 04       		.byte	0x4
+ 202 00bb CA010000 		.4byte	.LASF17
+ 203 00bf 03       		.uleb128 0x3
+ 204 00c0 04       		.byte	0x4
+ 205 00c1 07       		.byte	0x7
+ 206 00c2 D6010000 		.4byte	.LASF18
+ 207 00c6 06       		.uleb128 0x6
+ 208 00c7 00000000 		.4byte	.LASF28
+ 209 00cb 01       		.byte	0x1
+ 210 00cc 25       		.byte	0x25
+ 211 00cd 81000000 		.4byte	0x81
+ 212 00d1 00000000 		.4byte	.LFB35
+ 213 00d5 50000000 		.4byte	.LFE35-.LFB35
+ 214 00d9 01       		.uleb128 0x1
+ 215 00da 9C       		.byte	0x9c
+ 216 00db 85010000 		.4byte	0x185
+ 217 00df 07       		.uleb128 0x7
+ 218 00e0 72656700 		.ascii	"reg\000"
+ 219 00e4 01       		.byte	0x1
+ 220 00e5 25       		.byte	0x25
+ 221 00e6 8C000000 		.4byte	0x8c
+ 222 00ea 00000000 		.4byte	.LLST0
+ 223 00ee 08       		.uleb128 0x8
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 6
+
+
+ 224 00ef C0010000 		.4byte	.LASF19
+ 225 00f3 01       		.byte	0x1
+ 226 00f4 27       		.byte	0x27
+ 227 00f5 85010000 		.4byte	0x185
+ 228 00f9 02       		.uleb128 0x2
+ 229 00fa 91       		.byte	0x91
+ 230 00fb 74       		.sleb128 -12
+ 231 00fc 08       		.uleb128 0x8
+ 232 00fd 30000000 		.4byte	.LASF20
+ 233 0101 01       		.byte	0x1
+ 234 0102 29       		.byte	0x29
+ 235 0103 85010000 		.4byte	0x185
+ 236 0107 02       		.uleb128 0x2
+ 237 0108 91       		.byte	0x91
+ 238 0109 70       		.sleb128 -16
+ 239 010a 09       		.uleb128 0x9
+ 240 010b 18000000 		.4byte	.LVL2
+ 241 010f 95010000 		.4byte	0x195
+ 242 0113 2E010000 		.4byte	0x12e
+ 243 0117 0A       		.uleb128 0xa
+ 244 0118 01       		.uleb128 0x1
+ 245 0119 50       		.byte	0x50
+ 246 011a 02       		.uleb128 0x2
+ 247 011b 08       		.byte	0x8
+ 248 011c 68       		.byte	0x68
+ 249 011d 0A       		.uleb128 0xa
+ 250 011e 01       		.uleb128 0x1
+ 251 011f 51       		.byte	0x51
+ 252 0120 02       		.uleb128 0x2
+ 253 0121 91       		.byte	0x91
+ 254 0122 74       		.sleb128 -12
+ 255 0123 0A       		.uleb128 0xa
+ 256 0124 01       		.uleb128 0x1
+ 257 0125 52       		.byte	0x52
+ 258 0126 01       		.uleb128 0x1
+ 259 0127 31       		.byte	0x31
+ 260 0128 0A       		.uleb128 0xa
+ 261 0129 01       		.uleb128 0x1
+ 262 012a 53       		.byte	0x53
+ 263 012b 01       		.uleb128 0x1
+ 264 012c 32       		.byte	0x32
+ 265 012d 00       		.byte	0
+ 266 012e 0B       		.uleb128 0xb
+ 267 012f 1C000000 		.4byte	.LVL3
+ 268 0133 A1010000 		.4byte	0x1a1
+ 269 0137 0B       		.uleb128 0xb
+ 270 0138 24000000 		.4byte	.LVL4
+ 271 013c A1010000 		.4byte	0x1a1
+ 272 0140 09       		.uleb128 0x9
+ 273 0141 2E000000 		.4byte	.LVL5
+ 274 0145 AD010000 		.4byte	0x1ad
+ 275 0149 57010000 		.4byte	0x157
+ 276 014d 0A       		.uleb128 0xa
+ 277 014e 01       		.uleb128 0x1
+ 278 014f 50       		.byte	0x50
+ 279 0150 05       		.uleb128 0x5
+ 280 0151 03       		.byte	0x3
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 7
+
+
+ 281 0152 00000000 		.4byte	.LC0
+ 282 0156 00       		.byte	0
+ 283 0157 09       		.uleb128 0x9
+ 284 0158 3A000000 		.4byte	.LVL6
+ 285 015c B9010000 		.4byte	0x1b9
+ 286 0160 7B010000 		.4byte	0x17b
+ 287 0164 0A       		.uleb128 0xa
+ 288 0165 01       		.uleb128 0x1
+ 289 0166 50       		.byte	0x50
+ 290 0167 02       		.uleb128 0x2
+ 291 0168 08       		.byte	0x8
+ 292 0169 68       		.byte	0x68
+ 293 016a 0A       		.uleb128 0xa
+ 294 016b 01       		.uleb128 0x1
+ 295 016c 51       		.byte	0x51
+ 296 016d 02       		.uleb128 0x2
+ 297 016e 7D       		.byte	0x7d
+ 298 016f 00       		.sleb128 0
+ 299 0170 0A       		.uleb128 0xa
+ 300 0171 01       		.uleb128 0x1
+ 301 0172 52       		.byte	0x52
+ 302 0173 01       		.uleb128 0x1
+ 303 0174 31       		.byte	0x31
+ 304 0175 0A       		.uleb128 0xa
+ 305 0176 01       		.uleb128 0x1
+ 306 0177 53       		.byte	0x53
+ 307 0178 01       		.uleb128 0x1
+ 308 0179 31       		.byte	0x31
+ 309 017a 00       		.byte	0
+ 310 017b 0B       		.uleb128 0xb
+ 311 017c 3E000000 		.4byte	.LVL7
+ 312 0180 A1010000 		.4byte	0x1a1
+ 313 0184 00       		.byte	0
+ 314 0185 0C       		.uleb128 0xc
+ 315 0186 8C000000 		.4byte	0x8c
+ 316 018a 95010000 		.4byte	0x195
+ 317 018e 0D       		.uleb128 0xd
+ 318 018f BF000000 		.4byte	0xbf
+ 319 0193 00       		.byte	0
+ 320 0194 00       		.byte	0
+ 321 0195 0E       		.uleb128 0xe
+ 322 0196 46000000 		.4byte	.LASF21
+ 323 019a 46000000 		.4byte	.LASF21
+ 324 019e 05       		.byte	0x5
+ 325 019f 1301     		.2byte	0x113
+ 326 01a1 0E       		.uleb128 0xe
+ 327 01a2 F2010000 		.4byte	.LASF22
+ 328 01a6 F2010000 		.4byte	.LASF22
+ 329 01aa 05       		.byte	0x5
+ 330 01ab 0F01     		.2byte	0x10f
+ 331 01ad 0E       		.uleb128 0xe
+ 332 01ae E7000000 		.4byte	.LASF23
+ 333 01b2 E7000000 		.4byte	.LASF23
+ 334 01b6 06       		.byte	0x6
+ 335 01b7 2A03     		.2byte	0x32a
+ 336 01b9 0E       		.uleb128 0xe
+ 337 01ba 18000000 		.4byte	.LASF24
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 8
+
+
+ 338 01be 18000000 		.4byte	.LASF24
+ 339 01c2 05       		.byte	0x5
+ 340 01c3 1401     		.2byte	0x114
+ 341 01c5 00       		.byte	0
+ 342              		.section	.debug_abbrev,"",%progbits
+ 343              	.Ldebug_abbrev0:
+ 344 0000 01       		.uleb128 0x1
+ 345 0001 11       		.uleb128 0x11
+ 346 0002 01       		.byte	0x1
+ 347 0003 25       		.uleb128 0x25
+ 348 0004 0E       		.uleb128 0xe
+ 349 0005 13       		.uleb128 0x13
+ 350 0006 0B       		.uleb128 0xb
+ 351 0007 03       		.uleb128 0x3
+ 352 0008 0E       		.uleb128 0xe
+ 353 0009 1B       		.uleb128 0x1b
+ 354 000a 0E       		.uleb128 0xe
+ 355 000b 55       		.uleb128 0x55
+ 356 000c 17       		.uleb128 0x17
+ 357 000d 11       		.uleb128 0x11
+ 358 000e 01       		.uleb128 0x1
+ 359 000f 10       		.uleb128 0x10
+ 360 0010 17       		.uleb128 0x17
+ 361 0011 00       		.byte	0
+ 362 0012 00       		.byte	0
+ 363 0013 02       		.uleb128 0x2
+ 364 0014 16       		.uleb128 0x16
+ 365 0015 00       		.byte	0
+ 366 0016 03       		.uleb128 0x3
+ 367 0017 0E       		.uleb128 0xe
+ 368 0018 3A       		.uleb128 0x3a
+ 369 0019 0B       		.uleb128 0xb
+ 370 001a 3B       		.uleb128 0x3b
+ 371 001b 0B       		.uleb128 0xb
+ 372 001c 49       		.uleb128 0x49
+ 373 001d 13       		.uleb128 0x13
+ 374 001e 00       		.byte	0
+ 375 001f 00       		.byte	0
+ 376 0020 03       		.uleb128 0x3
+ 377 0021 24       		.uleb128 0x24
+ 378 0022 00       		.byte	0
+ 379 0023 0B       		.uleb128 0xb
+ 380 0024 0B       		.uleb128 0xb
+ 381 0025 3E       		.uleb128 0x3e
+ 382 0026 0B       		.uleb128 0xb
+ 383 0027 03       		.uleb128 0x3
+ 384 0028 0E       		.uleb128 0xe
+ 385 0029 00       		.byte	0
+ 386 002a 00       		.byte	0
+ 387 002b 04       		.uleb128 0x4
+ 388 002c 24       		.uleb128 0x24
+ 389 002d 00       		.byte	0
+ 390 002e 0B       		.uleb128 0xb
+ 391 002f 0B       		.uleb128 0xb
+ 392 0030 3E       		.uleb128 0x3e
+ 393 0031 0B       		.uleb128 0xb
+ 394 0032 03       		.uleb128 0x3
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 9
+
+
+ 395 0033 08       		.uleb128 0x8
+ 396 0034 00       		.byte	0
+ 397 0035 00       		.byte	0
+ 398 0036 05       		.uleb128 0x5
+ 399 0037 16       		.uleb128 0x16
+ 400 0038 00       		.byte	0
+ 401 0039 03       		.uleb128 0x3
+ 402 003a 0E       		.uleb128 0xe
+ 403 003b 3A       		.uleb128 0x3a
+ 404 003c 0B       		.uleb128 0xb
+ 405 003d 3B       		.uleb128 0x3b
+ 406 003e 05       		.uleb128 0x5
+ 407 003f 49       		.uleb128 0x49
+ 408 0040 13       		.uleb128 0x13
+ 409 0041 00       		.byte	0
+ 410 0042 00       		.byte	0
+ 411 0043 06       		.uleb128 0x6
+ 412 0044 2E       		.uleb128 0x2e
+ 413 0045 01       		.byte	0x1
+ 414 0046 3F       		.uleb128 0x3f
+ 415 0047 19       		.uleb128 0x19
+ 416 0048 03       		.uleb128 0x3
+ 417 0049 0E       		.uleb128 0xe
+ 418 004a 3A       		.uleb128 0x3a
+ 419 004b 0B       		.uleb128 0xb
+ 420 004c 3B       		.uleb128 0x3b
+ 421 004d 0B       		.uleb128 0xb
+ 422 004e 27       		.uleb128 0x27
+ 423 004f 19       		.uleb128 0x19
+ 424 0050 49       		.uleb128 0x49
+ 425 0051 13       		.uleb128 0x13
+ 426 0052 11       		.uleb128 0x11
+ 427 0053 01       		.uleb128 0x1
+ 428 0054 12       		.uleb128 0x12
+ 429 0055 06       		.uleb128 0x6
+ 430 0056 40       		.uleb128 0x40
+ 431 0057 18       		.uleb128 0x18
+ 432 0058 9742     		.uleb128 0x2117
+ 433 005a 19       		.uleb128 0x19
+ 434 005b 01       		.uleb128 0x1
+ 435 005c 13       		.uleb128 0x13
+ 436 005d 00       		.byte	0
+ 437 005e 00       		.byte	0
+ 438 005f 07       		.uleb128 0x7
+ 439 0060 05       		.uleb128 0x5
+ 440 0061 00       		.byte	0
+ 441 0062 03       		.uleb128 0x3
+ 442 0063 08       		.uleb128 0x8
+ 443 0064 3A       		.uleb128 0x3a
+ 444 0065 0B       		.uleb128 0xb
+ 445 0066 3B       		.uleb128 0x3b
+ 446 0067 0B       		.uleb128 0xb
+ 447 0068 49       		.uleb128 0x49
+ 448 0069 13       		.uleb128 0x13
+ 449 006a 02       		.uleb128 0x2
+ 450 006b 17       		.uleb128 0x17
+ 451 006c 00       		.byte	0
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 10
+
+
+ 452 006d 00       		.byte	0
+ 453 006e 08       		.uleb128 0x8
+ 454 006f 34       		.uleb128 0x34
+ 455 0070 00       		.byte	0
+ 456 0071 03       		.uleb128 0x3
+ 457 0072 0E       		.uleb128 0xe
+ 458 0073 3A       		.uleb128 0x3a
+ 459 0074 0B       		.uleb128 0xb
+ 460 0075 3B       		.uleb128 0x3b
+ 461 0076 0B       		.uleb128 0xb
+ 462 0077 49       		.uleb128 0x49
+ 463 0078 13       		.uleb128 0x13
+ 464 0079 02       		.uleb128 0x2
+ 465 007a 18       		.uleb128 0x18
+ 466 007b 00       		.byte	0
+ 467 007c 00       		.byte	0
+ 468 007d 09       		.uleb128 0x9
+ 469 007e 898201   		.uleb128 0x4109
+ 470 0081 01       		.byte	0x1
+ 471 0082 11       		.uleb128 0x11
+ 472 0083 01       		.uleb128 0x1
+ 473 0084 31       		.uleb128 0x31
+ 474 0085 13       		.uleb128 0x13
+ 475 0086 01       		.uleb128 0x1
+ 476 0087 13       		.uleb128 0x13
+ 477 0088 00       		.byte	0
+ 478 0089 00       		.byte	0
+ 479 008a 0A       		.uleb128 0xa
+ 480 008b 8A8201   		.uleb128 0x410a
+ 481 008e 00       		.byte	0
+ 482 008f 02       		.uleb128 0x2
+ 483 0090 18       		.uleb128 0x18
+ 484 0091 9142     		.uleb128 0x2111
+ 485 0093 18       		.uleb128 0x18
+ 486 0094 00       		.byte	0
+ 487 0095 00       		.byte	0
+ 488 0096 0B       		.uleb128 0xb
+ 489 0097 898201   		.uleb128 0x4109
+ 490 009a 00       		.byte	0
+ 491 009b 11       		.uleb128 0x11
+ 492 009c 01       		.uleb128 0x1
+ 493 009d 31       		.uleb128 0x31
+ 494 009e 13       		.uleb128 0x13
+ 495 009f 00       		.byte	0
+ 496 00a0 00       		.byte	0
+ 497 00a1 0C       		.uleb128 0xc
+ 498 00a2 01       		.uleb128 0x1
+ 499 00a3 01       		.byte	0x1
+ 500 00a4 49       		.uleb128 0x49
+ 501 00a5 13       		.uleb128 0x13
+ 502 00a6 01       		.uleb128 0x1
+ 503 00a7 13       		.uleb128 0x13
+ 504 00a8 00       		.byte	0
+ 505 00a9 00       		.byte	0
+ 506 00aa 0D       		.uleb128 0xd
+ 507 00ab 21       		.uleb128 0x21
+ 508 00ac 00       		.byte	0
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 11
+
+
+ 509 00ad 49       		.uleb128 0x49
+ 510 00ae 13       		.uleb128 0x13
+ 511 00af 2F       		.uleb128 0x2f
+ 512 00b0 0B       		.uleb128 0xb
+ 513 00b1 00       		.byte	0
+ 514 00b2 00       		.byte	0
+ 515 00b3 0E       		.uleb128 0xe
+ 516 00b4 2E       		.uleb128 0x2e
+ 517 00b5 00       		.byte	0
+ 518 00b6 3F       		.uleb128 0x3f
+ 519 00b7 19       		.uleb128 0x19
+ 520 00b8 3C       		.uleb128 0x3c
+ 521 00b9 19       		.uleb128 0x19
+ 522 00ba 6E       		.uleb128 0x6e
+ 523 00bb 0E       		.uleb128 0xe
+ 524 00bc 03       		.uleb128 0x3
+ 525 00bd 0E       		.uleb128 0xe
+ 526 00be 3A       		.uleb128 0x3a
+ 527 00bf 0B       		.uleb128 0xb
+ 528 00c0 3B       		.uleb128 0x3b
+ 529 00c1 05       		.uleb128 0x5
+ 530 00c2 00       		.byte	0
+ 531 00c3 00       		.byte	0
+ 532 00c4 00       		.byte	0
+ 533              		.section	.debug_loc,"",%progbits
+ 534              	.Ldebug_loc0:
+ 535              	.LLST0:
+ 536 0000 00000000 		.4byte	.LVL0
+ 537 0004 14000000 		.4byte	.LVL1
+ 538 0008 0100     		.2byte	0x1
+ 539 000a 50       		.byte	0x50
+ 540 000b 14000000 		.4byte	.LVL1
+ 541 000f 17000000 		.4byte	.LVL2-1
+ 542 0013 0200     		.2byte	0x2
+ 543 0015 71       		.byte	0x71
+ 544 0016 00       		.sleb128 0
+ 545 0017 17000000 		.4byte	.LVL2-1
+ 546 001b 50000000 		.4byte	.LFE35
+ 547 001f 0400     		.2byte	0x4
+ 548 0021 F3       		.byte	0xf3
+ 549 0022 01       		.uleb128 0x1
+ 550 0023 50       		.byte	0x50
+ 551 0024 9F       		.byte	0x9f
+ 552 0025 00000000 		.4byte	0
+ 553 0029 00000000 		.4byte	0
+ 554              		.section	.debug_aranges,"",%progbits
+ 555 0000 1C000000 		.4byte	0x1c
+ 556 0004 0200     		.2byte	0x2
+ 557 0006 00000000 		.4byte	.Ldebug_info0
+ 558 000a 04       		.byte	0x4
+ 559 000b 00       		.byte	0
+ 560 000c 0000     		.2byte	0
+ 561 000e 0000     		.2byte	0
+ 562 0010 00000000 		.4byte	.LFB35
+ 563 0014 50000000 		.4byte	.LFE35-.LFB35
+ 564 0018 00000000 		.4byte	0
+ 565 001c 00000000 		.4byte	0
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 12
+
+
+ 566              		.section	.debug_ranges,"",%progbits
+ 567              	.Ldebug_ranges0:
+ 568 0000 00000000 		.4byte	.LFB35
+ 569 0004 50000000 		.4byte	.LFE35
+ 570 0008 00000000 		.4byte	0
+ 571 000c 00000000 		.4byte	0
+ 572              		.section	.debug_line,"",%progbits
+ 573              	.Ldebug_line0:
+ 574 0000 5F010000 		.section	.debug_str,"MS",%progbits,1
+ 574      02003701 
+ 574      00000201 
+ 574      FB0E0D00 
+ 574      01010101 
+ 575              	.LASF28:
+ 576 0000 4759524F 		.ascii	"GYRO_READ_REG\000"
+ 576      5F524541 
+ 576      445F5245 
+ 576      4700
+ 577              	.LASF1:
+ 578 000e 5F5F7569 		.ascii	"__uint8_t\000"
+ 578      6E74385F 
+ 578      7400
+ 579              	.LASF24:
+ 580 0018 4932435F 		.ascii	"I2C_MS_I2CMasterReadBuf\000"
+ 580      4D535F49 
+ 580      32434D61 
+ 580      73746572 
+ 580      52656164 
+ 581              	.LASF20:
+ 582 0030 52656164 		.ascii	"ReadBuff\000"
+ 582      42756666 
+ 582      00
+ 583              	.LASF11:
+ 584 0039 696E7438 		.ascii	"int8_t\000"
+ 584      5F7400
+ 585              	.LASF14:
+ 586 0040 666C6F61 		.ascii	"float\000"
+ 586      7400
+ 587              	.LASF21:
+ 588 0046 4932435F 		.ascii	"I2C_MS_I2CMasterWriteBuf\000"
+ 588      4D535F49 
+ 588      32434D61 
+ 588      73746572 
+ 588      57726974 
+ 589              	.LASF7:
+ 590 005f 6C6F6E67 		.ascii	"long unsigned int\000"
+ 590      20756E73 
+ 590      69676E65 
+ 590      6420696E 
+ 590      7400
+ 591              	.LASF5:
+ 592 0071 73686F72 		.ascii	"short unsigned int\000"
+ 592      7420756E 
+ 592      7369676E 
+ 592      65642069 
+ 592      6E7400
+ 593              	.LASF27:
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 13
+
+
+ 594 0084 443A5C55 		.ascii	"D:\\UCU\\POC\\PSoC_Projects_Embedded\\PSoC_LAB2\\LA"
+ 594      43555C50 
+ 594      4F435C50 
+ 594      536F435F 
+ 594      50726F6A 
+ 595 00b2 42325F53 		.ascii	"B2_Sensors\\Design01.cydsn\000"
+ 595      656E736F 
+ 595      72735C44 
+ 595      65736967 
+ 595      6E30312E 
+ 596              	.LASF3:
+ 597 00cc 756E7369 		.ascii	"unsigned char\000"
+ 597      676E6564 
+ 597      20636861 
+ 597      7200
+ 598              	.LASF15:
+ 599 00da 646F7562 		.ascii	"double\000"
+ 599      6C6500
+ 600              	.LASF26:
+ 601 00e1 6932632E 		.ascii	"i2c.c\000"
+ 601      6300
+ 602              	.LASF23:
+ 603 00e7 55415254 		.ascii	"UART_TERM_UartPutString\000"
+ 603      5F544552 
+ 603      4D5F5561 
+ 603      72745075 
+ 603      74537472 
+ 604              	.LASF13:
+ 605 00ff 75696E74 		.ascii	"uint16\000"
+ 605      313600
+ 606              	.LASF10:
+ 607 0106 756E7369 		.ascii	"unsigned int\000"
+ 607      676E6564 
+ 607      20696E74 
+ 607      00
+ 608              	.LASF9:
+ 609 0113 6C6F6E67 		.ascii	"long long unsigned int\000"
+ 609      206C6F6E 
+ 609      6720756E 
+ 609      7369676E 
+ 609      65642069 
+ 610              	.LASF12:
+ 611 012a 75696E74 		.ascii	"uint8_t\000"
+ 611      385F7400 
+ 612              	.LASF25:
+ 613 0132 474E5520 		.ascii	"GNU C11 5.4.1 20160609 (release) [ARM/embedded-5-br"
+ 613      43313120 
+ 613      352E342E 
+ 613      31203230 
+ 613      31363036 
+ 614 0165 616E6368 		.ascii	"anch revision 237715] -mcpu=cortex-m0 -mthumb -g -O"
+ 614      20726576 
+ 614      6973696F 
+ 614      6E203233 
+ 614      37373135 
+ 615 0198 67202D66 		.ascii	"g -ffunction-sections -ffat-lto-objects\000"
+ 615      66756E63 
+ARM GAS  C:\Users\Lenovo\AppData\Local\Temp\ccE0y3IM.s 			page 14
+
+
+ 615      74696F6E 
+ 615      2D736563 
+ 615      74696F6E 
+ 616              	.LASF19:
+ 617 01c0 57726974 		.ascii	"WriteBuff\000"
+ 617      65427566 
+ 617      6600
+ 618              	.LASF17:
+ 619 01ca 6C6F6E67 		.ascii	"long double\000"
+ 619      20646F75 
+ 619      626C6500 
+ 620              	.LASF18:
+ 621 01d6 73697A65 		.ascii	"sizetype\000"
+ 621      74797065 
+ 621      00
+ 622              	.LASF8:
+ 623 01df 6C6F6E67 		.ascii	"long long int\000"
+ 623      206C6F6E 
+ 623      6720696E 
+ 623      7400
+ 624              	.LASF16:
+ 625 01ed 63686172 		.ascii	"char\000"
+ 625      00
+ 626              	.LASF22:
+ 627 01f2 4932435F 		.ascii	"I2C_MS_I2CMasterStatus\000"
+ 627      4D535F49 
+ 627      32434D61 
+ 627      73746572 
+ 627      53746174 
+ 628              	.LASF4:
+ 629 0209 73686F72 		.ascii	"short int\000"
+ 629      7420696E 
+ 629      7400
+ 630              	.LASF6:
+ 631 0213 6C6F6E67 		.ascii	"long int\000"
+ 631      20696E74 
+ 631      00
+ 632              	.LASF0:
+ 633 021c 5F5F696E 		.ascii	"__int8_t\000"
+ 633      74385F74 
+ 633      00
+ 634              	.LASF2:
+ 635 0225 7369676E 		.ascii	"signed char\000"
+ 635      65642063 
+ 635      68617200 
+ 636              		.ident	"GCC: (GNU Tools for ARM Embedded Processors) 5.4.1 20160609 (release) [ARM/embedded-5-bran

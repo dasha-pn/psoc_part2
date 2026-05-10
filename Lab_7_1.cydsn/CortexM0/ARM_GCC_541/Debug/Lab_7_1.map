@@ -1,0 +1,1320 @@
+Archive member included to satisfy reference by file (symbol)
+
+.\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+                              .\CortexM0\ARM_GCC_541\Debug\main.o (UART_Start)
+.\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+                              .\CortexM0\ARM_GCC_541\Debug\main.o (UART_SpiUartWriteTxData)
+.\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+                              .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o) (UART_UartInit)
+.\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                              .\CortexM0\ARM_GCC_541\Debug\main.o (TCPWM_SetInterruptMode)
+.\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+                              .\CortexM0\ARM_GCC_541\Debug\main.o (isr_timer_StartEx)
+.\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+                              .\CortexM0\ARM_GCC_541\Debug\main.o (Pin_LED_Write)
+.\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+                              .\CortexM0\ARM_GCC_541\Debug\main.o (Pin_TRIG_Write)
+.\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+                              .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o (CySysClkWriteImoFreq)
+.\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+                              .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o (CySysClkWcoStart)
+.\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyBootAsmGnu.o)
+                              .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o (CyDelayCycles)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_udivsi3.o)
+                              .\CortexM0\ARM_GCC_541\Debug\main.o (__aeabi_uidiv)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_divsi3.o)
+                              .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o) (__aeabi_idiv)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_dvmd_tls.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-errno.o)
+                              .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o (__errno)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-exit.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m/crt0.o (exit)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-impure.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-exit.o) (_global_impure_ptr)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-init.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m/crt0.o (__libc_init_array)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memcpy-stub.o)
+                              .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o (memcpy)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memset.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m/crt0.o (memset)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sprintf.o)
+                              .\CortexM0\ARM_GCC_541\Debug\main.o (sprintf)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sprintf.o) (_svfprintf_r)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o) (_printf_i)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memchr-stub.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o) (memchr)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memmove.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o) (memmove)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-freer.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o) (_free_r)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-mallocr.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o) (_malloc_r)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-reallocr.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o) (_realloc_r)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sbrkr.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-mallocr.o) (_sbrk_r)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-mlock.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-freer.o) (__malloc_lock)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-msizer.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-reallocr.o) (_malloc_usable_size_r)
+c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-reent.o)
+                              c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sbrkr.o) (errno)
+
+Allocating common symbols
+Common symbol       size              file
+
+errno               0x4               c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-reent.o)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crti.o
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crti.o
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crti.o
+ .data          0x00000000        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtbegin.o
+ .text          0x00000000       0x78 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .ARM.extab     0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .ARM.exidx     0x00000000        0x8 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\main.o
+ .data          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\main.o
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .data          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .bss           0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .text.CYCONFIGCPY
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .text.CYCONFIGCPYCODE
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+ .data          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+ .bss           0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+ .bss           0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+ .text._exit    0x00000000       0x14 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .data          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .text.UART_Stop
+                0x00000000       0x28 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .text.UART_SetRxFifoLevel
+                0x00000000       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .text.UART_SetTxFifoLevel
+                0x00000000       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .text.UART_ScbModeStop
+                0x00000000       0x10 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .data          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .bss           0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .text.UART_SpiUartReadRxData
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .text.UART_SpiUartGetRxBufferSize
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .text.UART_SpiUartClearRxBuffer
+                0x00000000       0x2c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .text.UART_SpiUartPutArray
+                0x00000000       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .text.UART_SpiUartGetTxBufferSize
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .text.UART_SpiUartClearTxBuffer
+                0x00000000       0x2c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .text.UART_SpiUartDisableIntRx
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .text.UART_SpiUartDisableIntTx
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .data          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .bss           0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartStop
+                0x00000000       0x38 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartSetRxAddress
+                0x00000000       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartSetRxAddressMask
+                0x00000000       0x38 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartGetChar
+                0x00000000       0x40 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartGetByte
+                0x00000000       0x50 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartSetRtsPolarity
+                0x00000000       0x3c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartSetRtsFifoLevel
+                0x00000000       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartPutString
+                0x00000000       0x38 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartPutCRLF
+                0x00000000       0x24 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartEnableCts
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartDisableCts
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartSetCtsPolarity
+                0x00000000       0x3c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text.UART_UartSendBreakBlocking
+                0x00000000       0x7c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .data          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_Stop
+                0x00000000       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetMode
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetQDMode
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetPrescaler
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetOneShot
+                0x00000000       0x50 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetPWMMode
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetPWMSyncKill
+                0x00000000       0x4c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetPWMStopOnKill
+                0x00000000       0x4c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetPWMDeadTime
+                0x00000000       0x50 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetPWMInvert
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_ReadCounter
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetCounterMode
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetCompareSwap
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_WritePeriodBuf
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_ReadPeriodBuf
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetPeriodSwap
+                0x00000000       0x4c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_WriteCompare
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_ReadCompare
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_WriteCompareBuf
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_ReadCompareBuf
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_ReadCaptureBuf
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetCaptureMode
+                0x00000000       0x44 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetReloadMode
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetStartMode
+                0x00000000       0x4c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetStopMode
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetCountMode
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_ReadStatus
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_GetInterruptSourceMasked
+                0x00000000       0x14 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text.TCPWM_SetInterrupt
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .data          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .bss           0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .text.isr_timer_Start
+                0x00000000       0x24 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .text.isr_timer_Stop
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .text.isr_timer_Interrupt
+                0x00000000        0xc .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .text.isr_timer_GetVector
+                0x00000000       0x14 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .text.isr_timer_GetPriority
+                0x00000000       0x2c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .text.isr_timer_GetState
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .text.isr_timer_SetPending
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .text.isr_timer_ClearPending
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .data          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .bss           0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .text.Pin_LED_SetDriveMode
+                0x00000000       0x30 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .text.Pin_LED_Read
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .text.Pin_LED_ReadDataReg
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .text.Pin_LED_SetInterruptMode
+                0x00000000       0x44 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .text.Pin_LED_ClearInterrupt
+                0x00000000       0x30 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .data          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .bss           0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .text.Pin_TRIG_SetDriveMode
+                0x00000000       0x2c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .text.Pin_TRIG_Read
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .text.Pin_TRIG_ReadDataReg
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .text.Pin_TRIG_SetInterruptMode
+                0x00000000       0x44 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .text.Pin_TRIG_ClearInterrupt
+                0x00000000       0x2c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .bss           0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysClkImoStart
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysClkImoStop
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysClkWriteHfclkDirect
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysEnablePumpClock
+                0x00000000       0x50 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysClkGetSysclkSource
+                0x00000000       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysClkWriteSysclkDiv
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysClkEcoStop
+                0x00000000       0x30 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysClkWriteEcoDiv
+                0x00000000       0x58 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysLvdEnable
+                0x00000000       0x64 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysLvdDisable
+                0x00000000       0x2c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysLvdGetInterruptSource
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysLvdClearInterrupt
+                0x00000000       0x14 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysGetResetReason
+                0x00000000       0x30 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyDisableInts
+                0x00000000       0x24 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyEnableInts
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyIntSetSysVector
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyIntGetSysVector
+                0x00000000       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyIntGetVector
+                0x00000000       0x38 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyIntSetPriority
+                0x00000000       0xa8 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyIntGetPriority
+                0x00000000       0x58 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyIntGetState
+                0x00000000       0x30 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyIntDisable
+                0x00000000       0x2c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyIntSetPending
+                0x00000000       0x2c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyIntClearPending
+                0x00000000       0x2c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySoftwareReset
+                0x00000000       0x24 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyDelayFreq
+                0x00000000       0x84 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickStart
+                0x00000000       0x24 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickInit
+                0x00000000       0x60 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickEnable
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickStop
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickEnableInterrupt
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickDisableInterrupt
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickSetReload
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickGetReload
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickGetValue
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickSetClockSource
+                0x00000000       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickGetClockSource
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickGetCountFlag
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickClear
+                0x00000000       0x14 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickSetCallback
+                0x00000000       0x2c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickGetCallback
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysTickServiceCallbacks
+                0x00000000       0x44 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CyGetUniqueId
+                0x00000000       0xc0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysSetRamAccessArbPriority
+                0x00000000       0x38 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysSetFlashAccessArbPriority
+                0x00000000       0x38 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysSetDmacAccessArbPriority
+                0x00000000       0x38 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text.CySysSetPeripheralAccessArbPriority
+                0x00000000       0xa0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .text          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .rodata        0x00000000        0xc .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkIloStart
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkIloStop
+                0x00000000       0x60 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkIloStartMeasurement
+                0x00000000       0x6c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkIloStopMeasurement
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkIloCompensate
+                0x00000000      0x158 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkIloEnabled
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkIloTrim
+                0x00000000      0x124 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkIloUpdateTrimReg
+                0x00000000       0xfc .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkIloRestoreFactoryTrim
+                0x00000000       0x4c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkGetLfclkSource
+                0x00000000       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkSetLfclkSource
+                0x00000000       0x54 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkWcoStop
+                0x00000000       0x60 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkWcoEnabled
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkWcoClockOutSelect
+                0x00000000       0x40 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtGetEnabledStatus
+                0x00000000       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtSetMode
+                0x00000000       0x5c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtGetMode
+                0x00000000       0x24 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtSetClearOnMatch
+                0x00000000       0x6c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtGetClearOnMatch
+                0x00000000       0x44 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtEnable
+                0x00000000       0x60 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtDisable
+                0x00000000       0x6c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtSetCascade
+                0x00000000       0x58 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtGetCascade
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtSetMatch
+                0x00000000       0x90 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtSetToggleBit
+                0x00000000       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtGetToggleBit
+                0x00000000       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtGetMatch
+                0x00000000       0x40 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtGetCount
+                0x00000000       0x54 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtGetInterruptSource
+                0x00000000       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtResetCounters
+                0x00000000       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtSetInterruptCallback
+                0x00000000       0x40 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtGetInterruptCallback
+                0x00000000       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtEnableCounterIsr
+                0x00000000       0x50 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtDisableCounterIsr
+                0x00000000       0x3c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWatchdogFeed
+                0x00000000       0x8c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkLfclkPosedgeCatch
+                0x00000000       0x98 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkLfclkPosedgeRestore
+                0x00000000       0x3c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysTimerDelay
+                0x00000000       0x68 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysTimerDelayUntilMatch
+                0x00000000       0xb0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .data          0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyBootAsmGnu.o)
+ .bss           0x00000000        0x0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyBootAsmGnu.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_udivsi3.o)
+ .text          0x00000000      0x1d4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_dvmd_tls.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-errno.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-errno.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-errno.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-exit.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-exit.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-exit.o)
+ .text.exit     0x00000000       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-exit.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-impure.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-impure.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-impure.o)
+ .rodata._global_impure_ptr
+                0x00000000        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-impure.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-init.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-init.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-init.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memcpy-stub.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memcpy-stub.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memcpy-stub.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memset.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memset.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memset.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sprintf.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sprintf.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sprintf.o)
+ .text._sprintf_r
+                0x00000000       0x40 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sprintf.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .text.__ssprint_r
+                0x00000000      0x100 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memchr-stub.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memchr-stub.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memchr-stub.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memmove.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memmove.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memmove.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-freer.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-freer.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-freer.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-mallocr.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-mallocr.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-mallocr.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-reallocr.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-reallocr.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-reallocr.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sbrkr.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sbrkr.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sbrkr.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-mlock.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-mlock.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-mlock.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-msizer.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-msizer.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-msizer.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-reent.o)
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-reent.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-reent.o)
+ .text.cleanup_glue
+                0x00000000       0x1a c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xcc c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-reent.o)
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtend.o
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtend.o
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtend.o
+ .text          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtn.o
+ .data          0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtn.o
+ .bss           0x00000000        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+rom              0x00000000         0x00040000         xr
+ram              0x20000000         0x00008000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crti.o
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtbegin.o
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+START GROUP
+LOAD .\CortexM0\ARM_GCC_541\Debug\main.o
+LOAD .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+LOAD .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+LOAD .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+LOAD .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a
+END GROUP
+START GROUP
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libc_nano.a
+END GROUP
+START GROUP
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libc_nano.a
+END GROUP
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtend.o
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtn.o
+START GROUP
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libc.a
+LOAD c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libnosys.a
+END GROUP
+                0x00000000                CY_APPL_ORIGIN = 0x0
+                0x00000100                CY_FLASH_ROW_SIZE = 0x100
+                0x00000001                CY_APPL_NUM = 0x1
+                0x00000001                CY_APPL_MAX = 0x1
+                0x00000040                CY_METADATA_SIZE = 0x40
+                0x00000000                CY_APPL_LOADABLE = 0x0
+                0x00000000                CY_CHECKSUM_EXCLUDE_SIZE = ALIGN (0x0, CY_FLASH_ROW_SIZE)
+                0x00000000                CY_APP_FOR_STACK_AND_COPIER = 0x0
+                [!provide]                PROVIDE (__cy_heap_start, _end)
+                0x00000001                PROVIDE (__cy_region_num, ((__cy_regions_end - __cy_regions) / 0x10))
+                0x20008000                PROVIDE (__cy_stack, (ORIGIN (ram) + LENGTH (ram)))
+                [!provide]                PROVIDE (__cy_heap_end, (__cy_stack - 0x800))
+
+.cybootloader   0x00000000        0x0
+ *(.cybootloader)
+                0x00000000                appl1_start = CY_APPL_ORIGIN?CY_APPL_ORIGIN:ALIGN (CY_FLASH_ROW_SIZE)
+                0x0001ff00                appl2_start = (appl1_start + ALIGN ((((LENGTH (rom) - appl1_start) - (0x2 * CY_FLASH_ROW_SIZE)) / 0x2), CY_FLASH_ROW_SIZE))
+                0x00000000                appl_start = (CY_APPL_NUM == 0x1)?appl1_start:appl2_start
+                0x00000001                cy_project_type_bootloader = (appl_start == 0x0)?0x1:0x0
+                0x00000000                cy_project_type_app_for_stack_and_copier = (CY_APP_FOR_STACK_AND_COPIER == 0x1)?0x1:0x0
+
+.text           0x00000000     0x1be2
+ CREATE_OBJECT_SYMBOLS
+                0x00000000                PROVIDE (__cy_interrupt_vector, RomVectors)
+ *(.romvectors)
+ .romvectors    0x00000000       0x10 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+                0x00000000                RomVectors
+                0x00000001                ASSERT ((. != __cy_interrupt_vector), No interrupt vector)
+                0x00000001                ASSERT (CY_APPL_ORIGIN?(SIZEOF (.cybootloader) <= CY_APPL_ORIGIN):0x1, Wrong image location)
+                0x00000010                PROVIDE (__cy_reset, Reset)
+ *(.text.Reset)
+ .text.Reset    0x00000010        0x8 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+                0x00000010                Reset
+                0x00000001                ASSERT ((. != __cy_reset), No reset code)
+ *(.psocinit)
+ .psocinit      0x00000018      0x234 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+                0x00000128                cyfitter_cfg
+                0x0000024c                . = MAX (., 0x100)
+ *(.text .text.* .gnu.linkonce.t.*)
+ .text          0x0000024c       0x60 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtbegin.o
+ .text.TCPWM_ISR_Handler
+                0x000002ac       0x70 .\CortexM0\ARM_GCC_541\Debug\main.o
+                0x000002ac                TCPWM_ISR_Handler
+ .text.uart_send_string
+                0x0000031c       0x2c .\CortexM0\ARM_GCC_541\Debug\main.o
+                0x0000031c                uart_send_string
+ .text.trigger_pulse
+                0x00000348       0x1c .\CortexM0\ARM_GCC_541\Debug\main.o
+                0x00000348                trigger_pulse
+ .text.main     0x00000364      0x150 .\CortexM0\ARM_GCC_541\Debug\main.o
+                0x00000364                main
+ .text.CYMEMZERO
+                0x000004b4       0x20 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .text.cfg_write_bytes32
+                0x000004d4       0x84 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .text.AnalogSetDefault
+                0x00000558       0x28 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .text.IntDefaultHandler
+                0x00000580       0x14 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+                0x00000580                IntDefaultHandler
+ .text._sbrk    0x00000594       0x50 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+                0x00000594                _sbrk
+ .text.Start_c  0x000005e4       0x98 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+                0x000005e4                Start_c
+ .text.initialize_psoc
+                0x0000067c       0x70 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+                0x0000067c                initialize_psoc
+ .text.UART_Init
+                0x000006ec       0x10 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+                0x000006ec                UART_Init
+ .text.UART_Enable
+                0x000006fc       0x24 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+                0x000006fc                UART_Enable
+ .text.UART_Start
+                0x00000720       0x24 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+                0x00000720                UART_Start
+ .text.UART_ScbEnableIntr
+                0x00000744        0xc .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .text.UART_ScbModePostEnable
+                0x00000750       0x10 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .text.UART_SpiUartWriteTxData
+                0x00000760       0x2c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+                0x00000760                UART_SpiUartWriteTxData
+ .text.UART_UartInit
+                0x0000078c       0xc4 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+                0x0000078c                UART_UartInit
+ .text.UART_UartPostEnable
+                0x00000850       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+                0x00000850                UART_UartPostEnable
+ .text.TCPWM_Init
+                0x00000884       0x38 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                0x00000884                TCPWM_Init
+ .text.TCPWM_Enable
+                0x000008bc       0x3c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                0x000008bc                TCPWM_Enable
+ .text.TCPWM_Start
+                0x000008f8       0x24 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                0x000008f8                TCPWM_Start
+ .text.TCPWM_WriteCounter
+                0x0000091c       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                0x0000091c                TCPWM_WriteCounter
+ .text.TCPWM_WritePeriod
+                0x0000093c       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                0x0000093c                TCPWM_WritePeriod
+ .text.TCPWM_ReadPeriod
+                0x0000095c       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                0x0000095c                TCPWM_ReadPeriod
+ .text.TCPWM_ReadCapture
+                0x00000974       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                0x00000974                TCPWM_ReadCapture
+ .text.TCPWM_TriggerCommand
+                0x0000098c       0x3c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                0x0000098c                TCPWM_TriggerCommand
+ .text.TCPWM_SetInterruptMode
+                0x000009c8       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                0x000009c8                TCPWM_SetInterruptMode
+ .text.TCPWM_GetInterruptSource
+                0x000009e4       0x14 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                0x000009e4                TCPWM_GetInterruptSource
+ .text.TCPWM_ClearInterrupt
+                0x000009f8       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                0x000009f8                TCPWM_ClearInterrupt
+ .text.isr_timer_StartEx
+                0x00000a14       0x28 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+                0x00000a14                isr_timer_StartEx
+ .text.isr_timer_SetVector
+                0x00000a3c       0x1c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+                0x00000a3c                isr_timer_SetVector
+ .text.isr_timer_SetPriority
+                0x00000a58       0x50 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+                0x00000a58                isr_timer_SetPriority
+ .text.isr_timer_Enable
+                0x00000aa8       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+                0x00000aa8                isr_timer_Enable
+ .text.isr_timer_Disable
+                0x00000ac0       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+                0x00000ac0                isr_timer_Disable
+ .text.Pin_LED_Write
+                0x00000ad8       0x50 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+                0x00000ad8                Pin_LED_Write
+ .text.Pin_TRIG_Write
+                0x00000b28       0x4c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+                0x00000b28                Pin_TRIG_Write
+ .text.CySysClkWriteImoFreq
+                0x00000b74      0x1e4 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+                0x00000b74                CySysClkWriteImoFreq
+ .text.CySysClkEcoStart
+                0x00000d58       0x74 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+                0x00000d58                CySysClkEcoStart
+ .text.CySysClkEcoReadStatus
+                0x00000dcc       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+                0x00000dcc                CySysClkEcoReadStatus
+ .text.CyIntSetVector
+                0x00000dec       0x4c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+                0x00000dec                CyIntSetVector
+ .text.CyIntEnable
+                0x00000e38       0x2c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+                0x00000e38                CyIntEnable
+ .text.CyHalt   0x00000e64       0x18 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+                0x00000e64                CyHalt
+ .text.CyDelay  0x00000e7c       0x4c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+                0x00000e7c                CyDelay
+ .text.CyDelayUs
+                0x00000ec8       0x28 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+                0x00000ec8                CyDelayUs
+ .text.CySysClkWcoSetHighPowerMode
+                0x00000ef0       0x4c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkWcoSetLowPowerMode
+                0x00000f3c       0x4c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysClkWcoStart
+                0x00000f88       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+                0x00000f88                CySysClkWcoStart
+ .text.CySysClkWcoSetPowerMode
+                0x00000fa8       0x40 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+                0x00000fa8                CySysClkWcoSetPowerMode
+ .text.CySysWdtLock
+                0x00000fe8       0x34 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+                0x00000fe8                CySysWdtLock
+ .text.CySysWdtLocked
+                0x0000101c       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .text.CySysWdtUnlock
+                0x0000103c       0x50 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+                0x0000103c                CySysWdtUnlock
+ .text.CySysWdtClearInterrupt
+                0x0000108c       0x70 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+                0x0000108c                CySysWdtClearInterrupt
+ .text.CySysWdtIsr
+                0x000010fc       0xec .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+                0x000010fc                CySysWdtIsr
+ .text          0x000011e8       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyBootAsmGnu.o)
+                0x000011e8                CyDelayCycles
+                0x000011fa                CyEnterCriticalSection
+                0x00001202                CyExitCriticalSection
+ .text          0x00001208      0x114 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_udivsi3.o)
+                0x00001208                __aeabi_uidiv
+                0x00001208                __udivsi3
+                0x00001314                __aeabi_uidivmod
+ .text          0x0000131c        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_dvmd_tls.o)
+                0x0000131c                __aeabi_idiv0
+                0x0000131c                __aeabi_ldiv0
+ .text.__errno  0x00001320        0xc c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-errno.o)
+                0x00001320                __errno
+ .text.__libc_init_array
+                0x0000132c       0x4c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-init.o)
+                0x0000132c                __libc_init_array
+ .text.memcpy   0x00001378       0x12 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memcpy-stub.o)
+                0x00001378                memcpy
+ .text.memset   0x0000138a       0x10 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memset.o)
+                0x0000138a                memset
+ *fill*         0x0000139a        0x2 
+ .text.sprintf  0x0000139c       0x44 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sprintf.o)
+                0x0000139c                siprintf
+                0x0000139c                sprintf
+ .text.__ssputs_r
+                0x000013e0       0xc4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o)
+                0x000013e0                __ssputs_r
+ .text._svfprintf_r
+                0x000014a4      0x1fc c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o)
+                0x000014a4                _svfiprintf_r
+                0x000014a4                _svfprintf_r
+ .text._printf_common
+                0x000016a0       0xdc c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                0x000016a0                _printf_common
+ .text._printf_i
+                0x0000177c      0x244 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                0x0000177c                _printf_i
+ .text.memchr   0x000019c0       0x16 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memchr-stub.o)
+                0x000019c0                memchr
+ .text.memmove  0x000019d6       0x2a c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memmove.o)
+                0x000019d6                memmove
+ .text._free_r  0x00001a00       0x98 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-freer.o)
+                0x00001a00                _free_r
+ .text._malloc_r
+                0x00001a98       0xc0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-mallocr.o)
+                0x00001a98                _malloc_r
+ .text._realloc_r
+                0x00001b58       0x4c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-reallocr.o)
+                0x00001b58                _realloc_r
+ .text._sbrk_r  0x00001ba4       0x24 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sbrkr.o)
+                0x00001ba4                _sbrk_r
+ .text.__malloc_lock
+                0x00001bc8        0x2 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-mlock.o)
+                0x00001bc8                __malloc_lock
+ .text.__malloc_unlock
+                0x00001bca        0x2 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-mlock.o)
+                0x00001bca                __malloc_unlock
+ .text._malloc_usable_size_r
+                0x00001bcc       0x16 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-msizer.o)
+                0x00001bcc                _malloc_usable_size_r
+ *(.plt)
+ *(.gnu.warning)
+ *(.glue_7t)
+ .glue_7t       0x00001be2        0x0 linker stubs
+ *(.glue_7)
+ .glue_7        0x00001be2        0x0 linker stubs
+ *(.vfp11_veneer)
+ .vfp11_veneer  0x00001be2        0x0 linker stubs
+ *(.bootloader)
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+ *(.gcc_except_table)
+
+.v4_bx          0x00001be4        0x0
+ .v4_bx         0x00001be4        0x0 linker stubs
+
+.iplt           0x00001be4        0x0
+ .iplt          0x00001be4        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtbegin.o
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+
+.eh_frame       0x00001be4        0x4
+ *(.eh_frame)
+ .eh_frame      0x00001be4        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtbegin.o
+ .eh_frame      0x00001be4        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtend.o
+                [!provide]                PROVIDE (__exidx_start, .)
+
+.ARM.exidx
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+                0x00001be8                __exidx_end = .
+
+.rodata         0x00001be8       0xf8
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata        0x00001be8       0x3f .\CortexM0\ARM_GCC_541\Debug\main.o
+ *fill*         0x00001c27        0x1 
+ .rodata        0x00001c28       0x1e .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ *fill*         0x00001c46        0x2 
+ .rodata        0x00001c48       0x2e .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+                0x00001c48                cyImoFreqMhz2Reg
+ .rodata.str1.1
+                0x00001c76        0x2 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-impure.o)
+ .rodata.str1.1
+                0x00001c78       0x11 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .rodata.str1.1
+                0x00001c89       0x22 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                0x00001cac                . = ALIGN (0x4)
+ *fill*         0x00001cab        0x1 
+ *(.init)
+ .init          0x00001cac        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crti.o
+                0x00001cac                _init
+ .init          0x00001cb0        0x8 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtn.o
+                0x00001cb8                . = ALIGN (0x4)
+                0x00001cb8                __preinit_array_start = .
+ *(.preinit_array)
+                0x00001cb8                __preinit_array_end = .
+                0x00001cb8                . = ALIGN (0x4)
+                0x00001cb8                __init_array_start = .
+ *(SORT(.init_array.*))
+ *(.init_array)
+ .init_array    0x00001cb8        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtbegin.o
+ .init_array    0x00001cbc        0x4 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+                0x00001cc0                __init_array_end = .
+                0x00001cc0                . = ALIGN (0x4)
+ *(.fini)
+ .fini          0x00001cc0        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crti.o
+                0x00001cc0                _fini
+ .fini          0x00001cc4        0x8 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtn.o
+                0x00001ccc                . = ALIGN (0x4)
+                0x00001ccc                __fini_array_start = .
+ *(.fini_array)
+ .fini_array    0x00001ccc        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtbegin.o
+ *(SORT(.fini_array.*))
+                0x00001cd0                __fini_array_end = .
+                0x00001cd0                . = ALIGN (0x4)
+ *crtbegin.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o) .ctors)
+ *(SORT(.ctors.*))
+ *crtend.o(.ctors)
+                0x00001cd0                . = ALIGN (0x4)
+ *crtbegin.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o) .dtors)
+ *(SORT(.dtors.*))
+ *crtend.o(.dtors)
+                0x00001cd0                . = ALIGN (0x4)
+                0x00001cd0                __cy_regions = .
+                0x00001cd0        0x4 LONG 0x1ce0 __cy_region_init_ram
+                0x00001cd4        0x4 LONG 0x200000c8 __cy_region_start_data
+                0x00001cd8        0x4 LONG 0x88 __cy_region_init_size_ram
+                0x00001cdc        0x4 LONG 0x60 __cy_region_zero_size_ram
+                0x00001ce0                __cy_regions_end = .
+                0x00001ce0                . = ALIGN (0x8)
+                0x00001ce0                _etext = .
+
+.cy_checksum_exclude
+                0x00001ce0        0x0
+ *(.cy_checksum_exclude)
+
+.ramvectors     0x20000000       0xc0
+                0x20000000                __cy_region_start_ram = .
+ *(.ramvectors)
+ .ramvectors    0x20000000       0xc0 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+                0x20000000                CyRamVectors
+
+.noinit         0x200000c0        0x4
+ *(.noinit)
+ .noinit        0x200000c0        0x4 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+
+.data           0x200000c8       0x88 load address 0x00001ce0
+                0x200000c8                __cy_region_start_data = .
+ *(.jcr)
+ .jcr           0x200000c8        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtbegin.o
+ .jcr           0x200000c8        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtend.o
+ *(.got.plt)
+ *(.got)
+ *(.shdata)
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x200000cc        0x4 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+ .data          0x200000d0       0x14 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+                0x200000d0                cydelayFreqHz
+                0x200000d4                cydelayFreqKhz
+                0x200000d8                cydelayFreqMhz
+                0x200000dc                cydelay32kMs
+                0x200000e0                CySysClkPumpConfig
+ .data          0x200000e4        0x8 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .data.impure_data
+                0x200000ec       0x60 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-impure.o)
+ .data._impure_ptr
+                0x2000014c        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-impure.o)
+                0x2000014c                _impure_ptr
+                0x20000150                . = ALIGN (0x8)
+ *(.ram)
+                0x20000150                _edata = .
+
+.igot.plt       0x20000150        0x0 load address 0x00001d68
+ .igot.plt      0x20000150        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtbegin.o
+
+.bss            0x20000150       0x60 load address 0x00001d68
+                0x20000150                PROVIDE (__bss_start__, .)
+ *(.shbss)
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss           0x20000150       0x1c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtbegin.o
+ .bss           0x2000016c        0xa .\CortexM0\ARM_GCC_541\Debug\main.o
+                0x2000016c                echo_start
+                0x20000170                echo_end
+                0x20000174                edge_count
+                0x20000175                measure_done
+ .bss           0x20000176        0x4 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+                0x20000176                UART_initVar
+                0x20000178                UART_IntrTxMask
+ .bss           0x2000017a        0x1 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                0x2000017a                TCPWM_initVar
+ *fill*         0x2000017b        0x1 
+ .bss           0x2000017c       0x28 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .bss.__malloc_sbrk_start
+                0x200001a4        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-mallocr.o)
+                0x200001a4                __malloc_sbrk_start
+ .bss.__malloc_free_list
+                0x200001a8        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-mallocr.o)
+                0x200001a8                __malloc_free_list
+ *(COMMON)
+ COMMON         0x200001ac        0x4 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-reent.o)
+                0x200001ac                errno
+                0x200001b0                . = ALIGN (0x8)
+ *(.ram.b)
+                0x200001b0                _end = .
+                0x200001b0                __end = .
+                0x200001b0                PROVIDE (end, .)
+                0x200001b0                PROVIDE (__bss_end__, .)
+                0x00001ce0                __cy_region_init_ram = LOADADDR (.data)
+                0x00000088                __cy_region_init_size_ram = (_edata - ADDR (.data))
+                0x00000060                __cy_region_zero_size_ram = (_end - _edata)
+
+.heap           0x200001b0       0x80 load address 0x00001d68
+                0x200001b0                . = _end
+                0x20000230                . = (. + 0x80)
+ *fill*         0x200001b0       0x80 
+                0x20000230                __cy_heap_limit = .
+
+.stack          0x20007800      0x800
+                0x20007800                __cy_stack_limit = .
+                0x20008000                . = (. + 0x800)
+ *fill*         0x20007800      0x800 
+                0x00000001                ASSERT ((__cy_stack_limit >= __cy_heap_limit), region RAM overflowed with stack)
+                0x00000000                cy_checksum_exclude_size = (CY_APPL_LOADABLE == 0x1)?SIZEOF (.cy_checksum_exclude):0x0
+                0x00000001                ASSERT ((cy_checksum_exclude_size <= CY_CHECKSUM_EXCLUDE_SIZE), CY_BOOT: Section .cy_checksum_exclude size exceedes specified limit.)
+                0x0003ffc0                cyloadermeta_start = (cy_project_type_bootloader || cy_project_type_app_for_stack_and_copier)?(LENGTH (rom) - CY_METADATA_SIZE):0xf0000000
+
+.cyloadermeta
+ *(.cyloadermeta)
+                0x0003ffc0                cyloadablemeta_start = cy_project_type_app_for_stack_and_copier?((LENGTH (rom) - CY_FLASH_ROW_SIZE) - CY_METADATA_SIZE):((LENGTH (rom) - (CY_FLASH_ROW_SIZE * (CY_APPL_NUM - 0x1))) - CY_METADATA_SIZE)
+
+.cyloadablemeta
+ *(.cyloadablemeta)
+
+.cyflashprotect
+                0x90400000       0x80
+ *(.cyflashprotect)
+ .cyflashprotect
+                0x90400000       0x80 .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+                0x90400000                cy_meta_flashprotect
+
+.cymeta         0x90500000        0xc
+ *(.cymeta)
+ .cymeta        0x90500000        0xc .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+                0x90500000                cy_metadata
+
+.cychipprotect  0x90600000        0x1
+ *(.cychipprotect)
+ .cychipprotect
+                0x90600000        0x1 .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+                0x90600000                cy_meta_chipprotect
+
+.rel.dyn        0x00001d68        0x0 load address 0x90600004
+ .rel.iplt      0x00001d68        0x0 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtbegin.o
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x828
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x38 .\CortexM0\ARM_GCC_541\Debug\main.o
+ .debug_aranges
+                0x00000038       0x50 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .debug_aranges
+                0x00000088       0x18 .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+ .debug_aranges
+                0x000000a0       0x48 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+ .debug_aranges
+                0x000000e8       0x60 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .debug_aranges
+                0x00000148       0x60 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .debug_aranges
+                0x000001a8       0x90 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .debug_aranges
+                0x00000238      0x158 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .debug_aranges
+                0x00000390       0x80 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .debug_aranges
+                0x00000410       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .debug_aranges
+                0x00000458       0x48 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .debug_aranges
+                0x000004a0      0x1d0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .debug_aranges
+                0x00000670      0x198 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .debug_aranges
+                0x00000808       0x20 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyBootAsmGnu.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000     0x32f9
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x236 .\CortexM0\ARM_GCC_541\Debug\main.o
+ .debug_info    0x00000236      0x35e .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .debug_info    0x00000594       0xf8 .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+ .debug_info    0x0000068c      0x312 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+ .debug_info    0x0000099e      0x1ca .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .debug_info    0x00000b68      0x218 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .debug_info    0x00000d80      0x320 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .debug_info    0x000010a0      0x6fb .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .debug_info    0x0000179b      0x24d .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .debug_info    0x000019e8      0x19a .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .debug_info    0x00001b82      0x19a .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .debug_info    0x00001d1c      0xab6 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .debug_info    0x000027d2      0xab3 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .debug_info    0x00003285       0x74 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyBootAsmGnu.o)
+
+.debug_abbrev   0x00000000      0xf4b
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x102 .\CortexM0\ARM_GCC_541\Debug\main.o
+ .debug_abbrev  0x00000102      0x18a .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .debug_abbrev  0x0000028c       0x5d .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+ .debug_abbrev  0x000002e9      0x1c8 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+ .debug_abbrev  0x000004b1       0xcb .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .debug_abbrev  0x0000057c      0x140 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .debug_abbrev  0x000006bc       0xfd .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .debug_abbrev  0x000007b9       0xfc .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .debug_abbrev  0x000008b5      0x16a .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .debug_abbrev  0x00000a1f       0xaa .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .debug_abbrev  0x00000ac9       0xaa .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .debug_abbrev  0x00000b73      0x19a .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .debug_abbrev  0x00000d0d      0x22a .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .debug_abbrev  0x00000f37       0x14 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyBootAsmGnu.o)
+
+.debug_line     0x00000000     0x1db3
+ *(.debug_line)
+ .debug_line    0x00000000      0x1ca .\CortexM0\ARM_GCC_541\Debug\main.o
+ .debug_line    0x000001ca      0x1a2 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .debug_line    0x0000036c      0x141 .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+ .debug_line    0x000004ad      0x1d0 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+ .debug_line    0x0000067d      0x105 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .debug_line    0x00000782      0x123 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .debug_line    0x000008a5      0x1c3 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .debug_line    0x00000a68      0x36e .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .debug_line    0x00000dd6      0x158 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .debug_line    0x00000f2e       0xbf .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .debug_line    0x00000fed       0xc0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .debug_line    0x000010ad      0x57d .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .debug_line    0x0000162a      0x721 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .debug_line    0x00001d4b       0x68 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyBootAsmGnu.o)
+
+.debug_frame    0x00000000     0x1f04
+ *(.debug_frame)
+ .debug_frame   0x00000000       0x8c .\CortexM0\ARM_GCC_541\Debug\main.o
+ .debug_frame   0x0000008c       0xe8 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .debug_frame   0x00000174       0xc8 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+ .debug_frame   0x0000023c      0x114 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .debug_frame   0x00000350      0x128 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .debug_frame   0x00000478      0x1dc .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .debug_frame   0x00000654      0x52c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .debug_frame   0x00000b80      0x190 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .debug_frame   0x00000d10       0xc8 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .debug_frame   0x00000dd8       0xc8 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .debug_frame   0x00000ea0      0x6c4 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .debug_frame   0x00001564      0x5f8 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .debug_frame   0x00001b5c       0x20 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_udivsi3.o)
+ .debug_frame   0x00001b7c       0x20 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_divsi3.o)
+ .debug_frame   0x00001b9c       0x20 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-errno.o)
+ .debug_frame   0x00001bbc       0x28 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-exit.o)
+ .debug_frame   0x00001be4       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-init.o)
+ .debug_frame   0x00001c10       0x28 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memcpy-stub.o)
+ .debug_frame   0x00001c38       0x20 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memset.o)
+ .debug_frame   0x00001c58       0x50 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sprintf.o)
+ .debug_frame   0x00001ca8       0x74 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .debug_frame   0x00001d1c       0x54 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .debug_frame   0x00001d70       0x20 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memchr-stub.o)
+ .debug_frame   0x00001d90       0x28 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memmove.o)
+ .debug_frame   0x00001db8       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-freer.o)
+ .debug_frame   0x00001de4       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-mallocr.o)
+ .debug_frame   0x00001e10       0x30 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-reallocr.o)
+ .debug_frame   0x00001e40       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sbrkr.o)
+ .debug_frame   0x00001e6c       0x30 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-mlock.o)
+ .debug_frame   0x00001e9c       0x20 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-msizer.o)
+ .debug_frame   0x00001ebc       0x48 c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-reent.o)
+
+.debug_str      0x00000000     0x1bba
+ *(.debug_str)
+ .debug_str     0x00000000      0x1e5 .\CortexM0\ARM_GCC_541\Debug\main.o
+                                0x23f (size before relaxing)
+ .debug_str     0x000001e5      0x115 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+                                0x2a4 (size before relaxing)
+ .debug_str     0x000002fa       0x59 .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+                                0x1ac (size before relaxing)
+ .debug_str     0x00000353      0x119 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+                                0x2b2 (size before relaxing)
+ .debug_str     0x0000046c       0xe5 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+                                0x25e (size before relaxing)
+ .debug_str     0x00000551      0x135 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+                                0x2b2 (size before relaxing)
+ .debug_str     0x00000686      0x1c2 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+                                0x361 (size before relaxing)
+ .debug_str     0x00000848      0x3e9 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+                                0x568 (size before relaxing)
+ .debug_str     0x00000c31      0x145 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+                                0x2d9 (size before relaxing)
+ .debug_str     0x00000d76       0xb9 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+                                0x228 (size before relaxing)
+ .debug_str     0x00000e2f       0x9c .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+                                0x22f (size before relaxing)
+ .debug_str     0x00000ecb      0x5df .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+                                0x7a1 (size before relaxing)
+ .debug_str     0x000014aa      0x710 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+                                0x8de (size before relaxing)
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_ranges   0x00000000      0x730
+ *(.debug_ranges)
+ .debug_ranges  0x00000000       0x28 .\CortexM0\ARM_GCC_541\Debug\main.o
+ .debug_ranges  0x00000028       0x40 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .debug_ranges  0x00000068       0x38 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+ .debug_ranges  0x000000a0       0x50 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .debug_ranges  0x000000f0       0x50 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .debug_ranges  0x00000140       0x80 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .debug_ranges  0x000001c0      0x148 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .debug_ranges  0x00000308       0x70 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .debug_ranges  0x00000378       0x38 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .debug_ranges  0x000003b0       0x38 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .debug_ranges  0x000003e8      0x1c0 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .debug_ranges  0x000005a8      0x188 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+
+.comment        0x00000000       0x6e
+ .comment       0x00000000       0x6e .\CortexM0\ARM_GCC_541\Debug\main.o
+                                 0x6f (size before relaxing)
+ .comment       0x0000006e       0x6f .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .comment       0x0000006e       0x6f .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+ .comment       0x0000006e       0x6f .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+ .comment       0x0000006e       0x6f .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .comment       0x0000006e       0x6f .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .comment       0x0000006e       0x6f .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .comment       0x0000006e       0x6f .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .comment       0x0000006e       0x6f .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .comment       0x0000006e       0x6f .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .comment       0x0000006e       0x6f .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .comment       0x0000006e       0x6f .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .comment       0x0000006e       0x6f .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.note.gnu.arm.ident
+ *(.note.gnu.arm.ident)
+
+.ARM.attributes
+                0x00000000       0x28
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x1e c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crti.o
+ .ARM.attributes
+                0x0000001e       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtbegin.o
+ .ARM.attributes
+                0x0000004a       0x1b c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .ARM.attributes
+                0x00000065       0x31 .\CortexM0\ARM_GCC_541\Debug\main.o
+ .ARM.attributes
+                0x00000096       0x31 .\CortexM0\ARM_GCC_541\Debug\cyfitter_cfg.o
+ .ARM.attributes
+                0x000000c7       0x31 .\CortexM0\ARM_GCC_541\Debug\cymetadata.o
+ .ARM.attributes
+                0x000000f8       0x31 .\CortexM0\ARM_GCC_541\Debug\Cm0Start.o
+ .ARM.attributes
+                0x00000129       0x31 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART.o)
+ .ARM.attributes
+                0x0000015a       0x31 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_SPI_UART.o)
+ .ARM.attributes
+                0x0000018b       0x31 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(UART_UART.o)
+ .ARM.attributes
+                0x000001bc       0x31 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(TCPWM.o)
+ .ARM.attributes
+                0x000001ed       0x31 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(isr_timer.o)
+ .ARM.attributes
+                0x0000021e       0x31 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_LED.o)
+ .ARM.attributes
+                0x0000024f       0x31 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(Pin_TRIG.o)
+ .ARM.attributes
+                0x00000280       0x31 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLib.o)
+ .ARM.attributes
+                0x000002b1       0x31 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyLFClk.o)
+ .ARM.attributes
+                0x000002e2       0x21 .\CortexM0\ARM_GCC_541\Debug\Lab_7_1.a(CyBootAsmGnu.o)
+ .ARM.attributes
+                0x00000303       0x1e c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x00000321       0x1e c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x0000033f       0x1e c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m\libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x0000035d       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-errno.o)
+ .ARM.attributes
+                0x00000389       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-exit.o)
+ .ARM.attributes
+                0x000003b5       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-impure.o)
+ .ARM.attributes
+                0x000003e1       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-init.o)
+ .ARM.attributes
+                0x0000040d       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memcpy-stub.o)
+ .ARM.attributes
+                0x00000439       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memset.o)
+ .ARM.attributes
+                0x00000465       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sprintf.o)
+ .ARM.attributes
+                0x00000491       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-svfprintf.o)
+ .ARM.attributes
+                0x000004bd       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .ARM.attributes
+                0x000004e9       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memchr-stub.o)
+ .ARM.attributes
+                0x00000515       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-memmove.o)
+ .ARM.attributes
+                0x00000541       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-freer.o)
+ .ARM.attributes
+                0x0000056d       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-mallocr.o)
+ .ARM.attributes
+                0x00000599       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-reallocr.o)
+ .ARM.attributes
+                0x000005c5       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-sbrkr.o)
+ .ARM.attributes
+                0x000005f1       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-mlock.o)
+ .ARM.attributes
+                0x0000061d       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-nano-msizer.o)
+ .ARM.attributes
+                0x00000649       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv6-m\libg_nano.a(lib_a-reent.o)
+ .ARM.attributes
+                0x00000675       0x2c c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtend.o
+ .ARM.attributes
+                0x000006a1       0x1e c:/program files (x86)/cypress/psoc creator/4.4/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv6-m/crtn.o
+
+/DISCARD/
+ *(.note.GNU-stack)
+OUTPUT(D:\UCU\poc\Lab7\Lab_7_1\Lab_7_1.cydsn\CortexM0\ARM_GCC_541\Debug\Lab_7_1.elf elf32-littlearm)

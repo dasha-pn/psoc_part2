@@ -1,0 +1,1421 @@
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 1
+
+
+   1              		.syntax unified
+   2              		.cpu cortex-m0
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 0
+  12              		.eabi_attribute 18, 4
+  13              		.thumb
+  14              		.syntax unified
+  15              		.file	"main.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.global	echo_start
+  20              		.bss
+  21              		.align	2
+  22              		.type	echo_start, %object
+  23              		.size	echo_start, 4
+  24              	echo_start:
+  25 0000 00000000 		.space	4
+  26              		.global	echo_end
+  27              		.align	2
+  28              		.type	echo_end, %object
+  29              		.size	echo_end, 4
+  30              	echo_end:
+  31 0004 00000000 		.space	4
+  32              		.global	edge_count
+  33              		.type	edge_count, %object
+  34              		.size	edge_count, 1
+  35              	edge_count:
+  36 0008 00       		.space	1
+  37              		.global	measure_done
+  38              		.type	measure_done, %object
+  39              		.size	measure_done, 1
+  40              	measure_done:
+  41 0009 00       		.space	1
+  42              		.section	.text.TCPWM_ISR_Handler,"ax",%progbits
+  43              		.align	2
+  44              		.global	TCPWM_ISR_Handler
+  45              		.code	16
+  46              		.thumb_func
+  47              		.type	TCPWM_ISR_Handler, %function
+  48              	TCPWM_ISR_Handler:
+  49              	.LFB36:
+  50              		.file 1 "main.c"
+   1:main.c        **** /* ========================================
+   2:main.c        ****  *
+   3:main.c        ****  * Copyright YOUR COMPANY, THE YEAR
+   4:main.c        ****  * All Rights Reserved
+   5:main.c        ****  * UNPUBLISHED, LICENSED SOFTWARE.
+   6:main.c        ****  *
+   7:main.c        ****  * CONFIDENTIAL AND PROPRIETARY INFORMATION
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 2
+
+
+   8:main.c        ****  * WHICH IS THE PROPERTY OF your company.
+   9:main.c        ****  *
+  10:main.c        ****  * ========================================
+  11:main.c        **** */
+  12:main.c        **** #include <project.h>
+  13:main.c        **** #include <stdio.h>
+  14:main.c        **** 
+  15:main.c        **** volatile uint32_t echo_start = 0;
+  16:main.c        **** volatile uint32_t echo_end = 0;
+  17:main.c        **** volatile uint8_t edge_count = 0;
+  18:main.c        **** volatile uint8_t measure_done = 0;
+  19:main.c        **** 
+  20:main.c        **** CY_ISR(TCPWM_ISR_Handler)
+  21:main.c        **** {
+  51              		.loc 1 21 0
+  52              		.cfi_startproc
+  53              		@ args = 0, pretend = 0, frame = 8
+  54              		@ frame_needed = 1, uses_anonymous_args = 0
+  55 0000 80B5     		push	{r7, lr}
+  56              		.cfi_def_cfa_offset 8
+  57              		.cfi_offset 7, -8
+  58              		.cfi_offset 14, -4
+  59 0002 82B0     		sub	sp, sp, #8
+  60              		.cfi_def_cfa_offset 16
+  61 0004 00AF     		add	r7, sp, #0
+  62              		.cfi_def_cfa_register 7
+  22:main.c        ****     uint32_t intr = TCPWM_GetInterruptSource();
+  63              		.loc 1 22 0
+  64 0006 FFF7FEFF 		bl	TCPWM_GetInterruptSource
+  65 000a 0300     		movs	r3, r0
+  66 000c 7B60     		str	r3, [r7, #4]
+  23:main.c        ****     
+  24:main.c        ****     if (intr & TCPWM_INTR_MASK_CC_MATCH)
+  67              		.loc 1 24 0
+  68 000e 7B68     		ldr	r3, [r7, #4]
+  69 0010 0222     		movs	r2, #2
+  70 0012 1340     		ands	r3, r2
+  71 0014 20D0     		beq	.L5
+  72              	.LBB2:
+  25:main.c        ****     {
+  26:main.c        ****         uint32_t cap = TCPWM_ReadCapture();
+  73              		.loc 1 26 0
+  74 0016 FFF7FEFF 		bl	TCPWM_ReadCapture
+  75 001a 0300     		movs	r3, r0
+  76 001c 3B60     		str	r3, [r7]
+  27:main.c        ****         
+  28:main.c        ****         if (edge_count == 0)
+  77              		.loc 1 28 0
+  78 001e 104B     		ldr	r3, .L6
+  79 0020 1B78     		ldrb	r3, [r3]
+  80 0022 DBB2     		uxtb	r3, r3
+  81 0024 002B     		cmp	r3, #0
+  82 0026 06D1     		bne	.L3
+  29:main.c        ****         {
+  30:main.c        ****             //перший фронт (rising)
+  31:main.c        ****             echo_start = cap;
+  83              		.loc 1 31 0
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 3
+
+
+  84 0028 0E4B     		ldr	r3, .L6+4
+  85 002a 3A68     		ldr	r2, [r7]
+  86 002c 1A60     		str	r2, [r3]
+  32:main.c        ****             edge_count = 1;
+  87              		.loc 1 32 0
+  88 002e 0C4B     		ldr	r3, .L6
+  89 0030 0122     		movs	r2, #1
+  90 0032 1A70     		strb	r2, [r3]
+  91 0034 0DE0     		b	.L4
+  92              	.L3:
+  33:main.c        ****         }
+  34:main.c        ****         else if (edge_count == 1)
+  93              		.loc 1 34 0
+  94 0036 0A4B     		ldr	r3, .L6
+  95 0038 1B78     		ldrb	r3, [r3]
+  96 003a DBB2     		uxtb	r3, r3
+  97 003c 012B     		cmp	r3, #1
+  98 003e 08D1     		bne	.L4
+  35:main.c        ****         {
+  36:main.c        ****             //другий фронт (falling)
+  37:main.c        ****             echo_end = cap;
+  99              		.loc 1 37 0
+ 100 0040 094B     		ldr	r3, .L6+8
+ 101 0042 3A68     		ldr	r2, [r7]
+ 102 0044 1A60     		str	r2, [r3]
+  38:main.c        ****             edge_count = 0;
+ 103              		.loc 1 38 0
+ 104 0046 064B     		ldr	r3, .L6
+ 105 0048 0022     		movs	r2, #0
+ 106 004a 1A70     		strb	r2, [r3]
+  39:main.c        ****             measure_done = 1;
+ 107              		.loc 1 39 0
+ 108 004c 074B     		ldr	r3, .L6+12
+ 109 004e 0122     		movs	r2, #1
+ 110 0050 1A70     		strb	r2, [r3]
+ 111              	.L4:
+  40:main.c        ****         }
+  41:main.c        ****         
+  42:main.c        ****         TCPWM_ClearInterrupt(TCPWM_INTR_MASK_CC_MATCH);
+ 112              		.loc 1 42 0
+ 113 0052 0220     		movs	r0, #2
+ 114 0054 FFF7FEFF 		bl	TCPWM_ClearInterrupt
+ 115              	.L5:
+ 116              	.LBE2:
+  43:main.c        ****     }
+  44:main.c        **** }
+ 117              		.loc 1 44 0
+ 118 0058 C046     		nop
+ 119 005a BD46     		mov	sp, r7
+ 120 005c 02B0     		add	sp, sp, #8
+ 121              		@ sp needed
+ 122 005e 80BD     		pop	{r7, pc}
+ 123              	.L7:
+ 124              		.align	2
+ 125              	.L6:
+ 126 0060 00000000 		.word	edge_count
+ 127 0064 00000000 		.word	echo_start
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 4
+
+
+ 128 0068 00000000 		.word	echo_end
+ 129 006c 00000000 		.word	measure_done
+ 130              		.cfi_endproc
+ 131              	.LFE36:
+ 132              		.size	TCPWM_ISR_Handler, .-TCPWM_ISR_Handler
+ 133              		.section	.text.uart_send_string,"ax",%progbits
+ 134              		.align	2
+ 135              		.global	uart_send_string
+ 136              		.code	16
+ 137              		.thumb_func
+ 138              		.type	uart_send_string, %function
+ 139              	uart_send_string:
+ 140              	.LFB37:
+  45:main.c        **** 
+  46:main.c        **** void uart_send_string(const char *str)
+  47:main.c        **** {
+ 141              		.loc 1 47 0
+ 142              		.cfi_startproc
+ 143              		@ args = 0, pretend = 0, frame = 8
+ 144              		@ frame_needed = 1, uses_anonymous_args = 0
+ 145 0000 80B5     		push	{r7, lr}
+ 146              		.cfi_def_cfa_offset 8
+ 147              		.cfi_offset 7, -8
+ 148              		.cfi_offset 14, -4
+ 149 0002 82B0     		sub	sp, sp, #8
+ 150              		.cfi_def_cfa_offset 16
+ 151 0004 00AF     		add	r7, sp, #0
+ 152              		.cfi_def_cfa_register 7
+ 153 0006 7860     		str	r0, [r7, #4]
+  48:main.c        ****     while (*str != '\0')
+ 154              		.loc 1 48 0
+ 155 0008 07E0     		b	.L9
+ 156              	.L10:
+  49:main.c        ****     {
+  50:main.c        ****         UART_UartPutChar((uint32)*str);
+ 157              		.loc 1 50 0
+ 158 000a 7B68     		ldr	r3, [r7, #4]
+ 159 000c 1B78     		ldrb	r3, [r3]
+ 160 000e 1800     		movs	r0, r3
+ 161 0010 FFF7FEFF 		bl	UART_SpiUartWriteTxData
+  51:main.c        ****         str++;
+ 162              		.loc 1 51 0
+ 163 0014 7B68     		ldr	r3, [r7, #4]
+ 164 0016 0133     		adds	r3, r3, #1
+ 165 0018 7B60     		str	r3, [r7, #4]
+ 166              	.L9:
+  48:main.c        ****     while (*str != '\0')
+ 167              		.loc 1 48 0
+ 168 001a 7B68     		ldr	r3, [r7, #4]
+ 169 001c 1B78     		ldrb	r3, [r3]
+ 170 001e 002B     		cmp	r3, #0
+ 171 0020 F3D1     		bne	.L10
+  52:main.c        ****     }
+  53:main.c        **** }
+ 172              		.loc 1 53 0
+ 173 0022 C046     		nop
+ 174 0024 BD46     		mov	sp, r7
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 5
+
+
+ 175 0026 02B0     		add	sp, sp, #8
+ 176              		@ sp needed
+ 177 0028 80BD     		pop	{r7, pc}
+ 178              		.cfi_endproc
+ 179              	.LFE37:
+ 180              		.size	uart_send_string, .-uart_send_string
+ 181 002a C046     		.section	.text.trigger_pulse,"ax",%progbits
+ 182              		.align	2
+ 183              		.global	trigger_pulse
+ 184              		.code	16
+ 185              		.thumb_func
+ 186              		.type	trigger_pulse, %function
+ 187              	trigger_pulse:
+ 188              	.LFB38:
+  54:main.c        **** 
+  55:main.c        **** void trigger_pulse(void)
+  56:main.c        **** {
+ 189              		.loc 1 56 0
+ 190              		.cfi_startproc
+ 191              		@ args = 0, pretend = 0, frame = 0
+ 192              		@ frame_needed = 1, uses_anonymous_args = 0
+ 193 0000 80B5     		push	{r7, lr}
+ 194              		.cfi_def_cfa_offset 8
+ 195              		.cfi_offset 7, -8
+ 196              		.cfi_offset 14, -4
+ 197 0002 00AF     		add	r7, sp, #0
+ 198              		.cfi_def_cfa_register 7
+  57:main.c        ****     Pin_TRIG_Write(1u);
+ 199              		.loc 1 57 0
+ 200 0004 0120     		movs	r0, #1
+ 201 0006 FFF7FEFF 		bl	Pin_TRIG_Write
+  58:main.c        ****     CyDelayUs(10);
+ 202              		.loc 1 58 0
+ 203 000a 0A20     		movs	r0, #10
+ 204 000c FFF7FEFF 		bl	CyDelayUs
+  59:main.c        ****     Pin_TRIG_Write(0u);
+ 205              		.loc 1 59 0
+ 206 0010 0020     		movs	r0, #0
+ 207 0012 FFF7FEFF 		bl	Pin_TRIG_Write
+  60:main.c        **** }
+ 208              		.loc 1 60 0
+ 209 0016 C046     		nop
+ 210 0018 BD46     		mov	sp, r7
+ 211              		@ sp needed
+ 212 001a 80BD     		pop	{r7, pc}
+ 213              		.cfi_endproc
+ 214              	.LFE38:
+ 215              		.size	trigger_pulse, .-trigger_pulse
+ 216              		.section	.rodata
+ 217              		.align	2
+ 218              	.LC7:
+ 219 0000 4E6F2065 		.ascii	"No echo detected\015\012\000"
+ 219      63686F20 
+ 219      64657465 
+ 219      63746564 
+ 219      0D0A00
+ 220              		.global	__aeabi_uidiv
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 6
+
+
+ 221 0013 00       		.align	2
+ 222              	.LC11:
+ 223 0014 4F757420 		.ascii	"Out of range: %lu cm\015\012\000"
+ 223      6F662072 
+ 223      616E6765 
+ 223      3A20256C 
+ 223      7520636D 
+ 224 002b 00       		.align	2
+ 225              	.LC13:
+ 226 002c 44697374 		.ascii	"Distance: %lu cm\015\012\000"
+ 226      616E6365 
+ 226      3A20256C 
+ 226      7520636D 
+ 226      0D0A00
+ 227              		.section	.text.main,"ax",%progbits
+ 228              		.align	2
+ 229              		.global	main
+ 230              		.code	16
+ 231              		.thumb_func
+ 232              		.type	main, %function
+ 233              	main:
+ 234              	.LFB39:
+  61:main.c        **** 
+  62:main.c        **** int main(void)
+  63:main.c        **** {
+ 235              		.loc 1 63 0
+ 236              		.cfi_startproc
+ 237              		@ args = 0, pretend = 0, frame = 80
+ 238              		@ frame_needed = 1, uses_anonymous_args = 0
+ 239 0000 80B5     		push	{r7, lr}
+ 240              		.cfi_def_cfa_offset 8
+ 241              		.cfi_offset 7, -8
+ 242              		.cfi_offset 14, -4
+ 243 0002 94B0     		sub	sp, sp, #80
+ 244              		.cfi_def_cfa_offset 88
+ 245 0004 00AF     		add	r7, sp, #0
+ 246              		.cfi_def_cfa_register 7
+  64:main.c        ****     CyGlobalIntEnable;
+ 247              		.loc 1 64 0
+ 248              		.syntax divided
+ 249              	@ 64 "main.c" 1
+ 250 0006 62B6     		CPSIE   i
+ 251              	@ 0 "" 2
+  65:main.c        **** 
+  66:main.c        ****     UART_Start();
+ 252              		.loc 1 66 0
+ 253              		.thumb
+ 254              		.syntax unified
+ 255 0008 FFF7FEFF 		bl	UART_Start
+  67:main.c        ****     TCPWM_Start();
+ 256              		.loc 1 67 0
+ 257 000c FFF7FEFF 		bl	TCPWM_Start
+  68:main.c        ****     
+  69:main.c        ****     TCPWM_SetInterruptMode(TCPWM_INTR_MASK_CC_MATCH);
+ 258              		.loc 1 69 0
+ 259 0010 0220     		movs	r0, #2
+ 260 0012 FFF7FEFF 		bl	TCPWM_SetInterruptMode
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 7
+
+
+  70:main.c        ****     isr_timer_StartEx(TCPWM_ISR_Handler);
+ 261              		.loc 1 70 0
+ 262 0016 454B     		ldr	r3, .L24
+ 263 0018 1800     		movs	r0, r3
+ 264 001a FFF7FEFF 		bl	isr_timer_StartEx
+  71:main.c        ****     
+  72:main.c        ****     /* Початковий стан пінів */
+  73:main.c        ****     Pin_TRIG_Write(0u);
+ 265              		.loc 1 73 0
+ 266 001e 0020     		movs	r0, #0
+ 267 0020 FFF7FEFF 		bl	Pin_TRIG_Write
+  74:main.c        ****     Pin_LED_Write(0u);
+ 268              		.loc 1 74 0
+ 269 0024 0020     		movs	r0, #0
+ 270 0026 FFF7FEFF 		bl	Pin_LED_Write
+ 271              	.L23:
+ 272              	.LBB3:
+  75:main.c        ****     
+  76:main.c        ****     char buffer[64];
+  77:main.c        ****     
+  78:main.c        ****     for(;;)
+  79:main.c        ****     {
+  80:main.c        ****         measure_done = 0;
+ 273              		.loc 1 80 0
+ 274 002a 414B     		ldr	r3, .L24+4
+ 275 002c 0022     		movs	r2, #0
+ 276 002e 1A70     		strb	r2, [r3]
+  81:main.c        ****         edge_count = 0;
+ 277              		.loc 1 81 0
+ 278 0030 404B     		ldr	r3, .L24+8
+ 279 0032 0022     		movs	r2, #0
+ 280 0034 1A70     		strb	r2, [r3]
+  82:main.c        **** 
+  83:main.c        ****         TCPWM_ClearInterrupt(TCPWM_INTR_MASK_CC_MATCH);
+ 281              		.loc 1 83 0
+ 282 0036 0220     		movs	r0, #2
+ 283 0038 FFF7FEFF 		bl	TCPWM_ClearInterrupt
+  84:main.c        ****         
+  85:main.c        ****         trigger_pulse();
+ 284              		.loc 1 85 0
+ 285 003c FFF7FEFF 		bl	trigger_pulse
+  86:main.c        ****         
+  87:main.c        ****         uint16_t timeout = 6000;
+ 286              		.loc 1 87 0
+ 287 0040 4E23     		movs	r3, #78
+ 288 0042 FB18     		adds	r3, r7, r3
+ 289 0044 3C4A     		ldr	r2, .L24+12
+ 290 0046 1A80     		strh	r2, [r3]
+  88:main.c        ****         while (!measure_done && timeout > 0)
+ 291              		.loc 1 88 0
+ 292 0048 09E0     		b	.L13
+ 293              	.L15:
+  89:main.c        ****         {
+  90:main.c        ****             CyDelayUs(10);
+ 294              		.loc 1 90 0
+ 295 004a 0A20     		movs	r0, #10
+ 296 004c FFF7FEFF 		bl	CyDelayUs
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 8
+
+
+  91:main.c        ****             timeout--;
+ 297              		.loc 1 91 0
+ 298 0050 4E23     		movs	r3, #78
+ 299 0052 FB18     		adds	r3, r7, r3
+ 300 0054 1A88     		ldrh	r2, [r3]
+ 301 0056 4E23     		movs	r3, #78
+ 302 0058 FB18     		adds	r3, r7, r3
+ 303 005a 013A     		subs	r2, r2, #1
+ 304 005c 1A80     		strh	r2, [r3]
+ 305              	.L13:
+  88:main.c        ****         while (!measure_done && timeout > 0)
+ 306              		.loc 1 88 0
+ 307 005e 344B     		ldr	r3, .L24+4
+ 308 0060 1B78     		ldrb	r3, [r3]
+ 309 0062 DBB2     		uxtb	r3, r3
+ 310 0064 002B     		cmp	r3, #0
+ 311 0066 04D1     		bne	.L14
+  88:main.c        ****         while (!measure_done && timeout > 0)
+ 312              		.loc 1 88 0 is_stmt 0 discriminator 1
+ 313 0068 4E23     		movs	r3, #78
+ 314 006a FB18     		adds	r3, r7, r3
+ 315 006c 1B88     		ldrh	r3, [r3]
+ 316 006e 002B     		cmp	r3, #0
+ 317 0070 EBD1     		bne	.L15
+ 318              	.L14:
+  92:main.c        ****         }
+  93:main.c        ****         
+  94:main.c        ****         if (!measure_done)
+ 319              		.loc 1 94 0 is_stmt 1
+ 320 0072 2F4B     		ldr	r3, .L24+4
+ 321 0074 1B78     		ldrb	r3, [r3]
+ 322 0076 DBB2     		uxtb	r3, r3
+ 323 0078 002B     		cmp	r3, #0
+ 324 007a 07D1     		bne	.L16
+  95:main.c        ****         {
+  96:main.c        ****             uart_send_string("No echo detected\r\n");
+ 325              		.loc 1 96 0
+ 326 007c 2F4B     		ldr	r3, .L24+16
+ 327 007e 1800     		movs	r0, r3
+ 328 0080 FFF7FEFF 		bl	uart_send_string
+  97:main.c        ****             Pin_LED_Write(0u);
+ 329              		.loc 1 97 0
+ 330 0084 0020     		movs	r0, #0
+ 331 0086 FFF7FEFF 		bl	Pin_LED_Write
+ 332 008a 4AE0     		b	.L17
+ 333              	.L16:
+ 334              	.LBB4:
+  98:main.c        ****         }
+  99:main.c        ****         else
+ 100:main.c        ****         {
+ 101:main.c        ****             uint32_t pulse_duration;
+ 102:main.c        ****             
+ 103:main.c        ****             if (echo_end >= echo_start)
+ 335              		.loc 1 103 0
+ 336 008c 2C4B     		ldr	r3, .L24+20
+ 337 008e 1A68     		ldr	r2, [r3]
+ 338 0090 2C4B     		ldr	r3, .L24+24
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 9
+
+
+ 339 0092 1B68     		ldr	r3, [r3]
+ 340 0094 9A42     		cmp	r2, r3
+ 341 0096 06D3     		bcc	.L18
+ 104:main.c        ****             {
+ 105:main.c        ****                 pulse_duration = echo_end - echo_start;
+ 342              		.loc 1 105 0
+ 343 0098 294B     		ldr	r3, .L24+20
+ 344 009a 1A68     		ldr	r2, [r3]
+ 345 009c 294B     		ldr	r3, .L24+24
+ 346 009e 1B68     		ldr	r3, [r3]
+ 347 00a0 D31A     		subs	r3, r2, r3
+ 348 00a2 BB64     		str	r3, [r7, #72]
+ 349 00a4 0CE0     		b	.L19
+ 350              	.L18:
+ 351              	.LBB5:
+ 106:main.c        ****             }
+ 107:main.c        ****             else
+ 108:main.c        ****             {
+ 109:main.c        ****                 uint32_t period = TCPWM_ReadPeriod();
+ 352              		.loc 1 109 0
+ 353 00a6 FFF7FEFF 		bl	TCPWM_ReadPeriod
+ 354 00aa 0300     		movs	r3, r0
+ 355 00ac 7B64     		str	r3, [r7, #68]
+ 110:main.c        ****                 pulse_duration = (period - echo_start) + echo_end + 1;
+ 356              		.loc 1 110 0
+ 357 00ae 254B     		ldr	r3, .L24+24
+ 358 00b0 1B68     		ldr	r3, [r3]
+ 359 00b2 7A6C     		ldr	r2, [r7, #68]
+ 360 00b4 D21A     		subs	r2, r2, r3
+ 361 00b6 224B     		ldr	r3, .L24+20
+ 362 00b8 1B68     		ldr	r3, [r3]
+ 363 00ba D318     		adds	r3, r2, r3
+ 364 00bc 0133     		adds	r3, r3, #1
+ 365 00be BB64     		str	r3, [r7, #72]
+ 366              	.L19:
+ 367              	.LBE5:
+ 111:main.c        ****             }
+ 112:main.c        ****             /* швидкість звуку ~340 м/с = 0.034 см/мкс
+ 113:main.c        ****              * відстань = (час * 0.034) / 2
+ 114:main.c        ****              * спрощена формула: час / 58 */
+ 115:main.c        ****             uint32_t distance_cm = pulse_duration / 58u;
+ 368              		.loc 1 115 0
+ 369 00c0 BB6C     		ldr	r3, [r7, #72]
+ 370 00c2 3A21     		movs	r1, #58
+ 371 00c4 1800     		movs	r0, r3
+ 372 00c6 FFF7FEFF 		bl	__aeabi_uidiv
+ 373 00ca 0300     		movs	r3, r0
+ 374 00cc 3B64     		str	r3, [r7, #64]
+ 116:main.c        ****             
+ 117:main.c        ****             if (distance_cm < 1|| distance_cm > 400)
+ 375              		.loc 1 117 0
+ 376 00ce 3B6C     		ldr	r3, [r7, #64]
+ 377 00d0 002B     		cmp	r3, #0
+ 378 00d2 04D0     		beq	.L20
+ 379              		.loc 1 117 0 is_stmt 0 discriminator 1
+ 380 00d4 3A6C     		ldr	r2, [r7, #64]
+ 381 00d6 C823     		movs	r3, #200
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 10
+
+
+ 382 00d8 5B00     		lsls	r3, r3, #1
+ 383 00da 9A42     		cmp	r2, r3
+ 384 00dc 0DD9     		bls	.L21
+ 385              	.L20:
+ 118:main.c        ****             {
+ 119:main.c        ****                 sprintf(buffer, "Out of range: %lu cm\r\n", 
+ 386              		.loc 1 119 0 is_stmt 1
+ 387 00de 3A6C     		ldr	r2, [r7, #64]
+ 388 00e0 1949     		ldr	r1, .L24+28
+ 389 00e2 3B00     		movs	r3, r7
+ 390 00e4 1800     		movs	r0, r3
+ 391 00e6 FFF7FEFF 		bl	sprintf
+ 120:main.c        ****                         (unsigned long)distance_cm);
+ 121:main.c        ****                 uart_send_string(buffer);
+ 392              		.loc 1 121 0
+ 393 00ea 3B00     		movs	r3, r7
+ 394 00ec 1800     		movs	r0, r3
+ 395 00ee FFF7FEFF 		bl	uart_send_string
+ 122:main.c        ****                 Pin_LED_Write(0u);
+ 396              		.loc 1 122 0
+ 397 00f2 0020     		movs	r0, #0
+ 398 00f4 FFF7FEFF 		bl	Pin_LED_Write
+ 399 00f8 13E0     		b	.L17
+ 400              	.L21:
+ 123:main.c        ****             }
+ 124:main.c        ****             else
+ 125:main.c        ****             {
+ 126:main.c        ****                 sprintf(buffer, "Distance: %lu cm\r\n", 
+ 401              		.loc 1 126 0
+ 402 00fa 3A6C     		ldr	r2, [r7, #64]
+ 403 00fc 1349     		ldr	r1, .L24+32
+ 404 00fe 3B00     		movs	r3, r7
+ 405 0100 1800     		movs	r0, r3
+ 406 0102 FFF7FEFF 		bl	sprintf
+ 127:main.c        ****                         (unsigned long)distance_cm);
+ 128:main.c        ****                 uart_send_string(buffer);
+ 407              		.loc 1 128 0
+ 408 0106 3B00     		movs	r3, r7
+ 409 0108 1800     		movs	r0, r3
+ 410 010a FFF7FEFF 		bl	uart_send_string
+ 129:main.c        ****                 
+ 130:main.c        ****                 if (distance_cm > 50u)
+ 411              		.loc 1 130 0
+ 412 010e 3B6C     		ldr	r3, [r7, #64]
+ 413 0110 322B     		cmp	r3, #50
+ 414 0112 03D9     		bls	.L22
+ 131:main.c        ****                 {
+ 132:main.c        ****                     Pin_LED_Write(1u);
+ 415              		.loc 1 132 0
+ 416 0114 0120     		movs	r0, #1
+ 417 0116 FFF7FEFF 		bl	Pin_LED_Write
+ 418 011a 02E0     		b	.L17
+ 419              	.L22:
+ 133:main.c        ****                 }
+ 134:main.c        ****                 else
+ 135:main.c        ****                 {
+ 136:main.c        ****                     Pin_LED_Write(0u);
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 11
+
+
+ 420              		.loc 1 136 0
+ 421 011c 0020     		movs	r0, #0
+ 422 011e FFF7FEFF 		bl	Pin_LED_Write
+ 423              	.L17:
+ 424              	.LBE4:
+ 137:main.c        ****                 }
+ 138:main.c        ****             }
+ 139:main.c        ****         }
+ 140:main.c        ****         CyDelay(250);
+ 425              		.loc 1 140 0
+ 426 0122 FA20     		movs	r0, #250
+ 427 0124 FFF7FEFF 		bl	CyDelay
+ 428              	.LBE3:
+ 141:main.c        ****     }
+ 429              		.loc 1 141 0
+ 430 0128 7FE7     		b	.L23
+ 431              	.L25:
+ 432 012a C046     		.align	2
+ 433              	.L24:
+ 434 012c 00000000 		.word	TCPWM_ISR_Handler
+ 435 0130 00000000 		.word	measure_done
+ 436 0134 00000000 		.word	edge_count
+ 437 0138 70170000 		.word	6000
+ 438 013c 00000000 		.word	.LC7
+ 439 0140 00000000 		.word	echo_end
+ 440 0144 00000000 		.word	echo_start
+ 441 0148 14000000 		.word	.LC11
+ 442 014c 2C000000 		.word	.LC13
+ 443              		.cfi_endproc
+ 444              	.LFE39:
+ 445              		.size	main, .-main
+ 446              		.text
+ 447              	.Letext0:
+ 448              		.file 2 "c:\\program files (x86)\\cypress\\psoc creator\\4.4\\psoc creator\\import\\gnu\\arm\\5.4.
+ 449              		.file 3 "c:\\program files (x86)\\cypress\\psoc creator\\4.4\\psoc creator\\import\\gnu\\arm\\5.4.
+ 450              		.file 4 "Generated_Source\\PSoC4/cytypes.h"
+ 451              		.section	.debug_info,"",%progbits
+ 452              	.Ldebug_info0:
+ 453 0000 32020000 		.4byte	0x232
+ 454 0004 0400     		.2byte	0x4
+ 455 0006 00000000 		.4byte	.Ldebug_abbrev0
+ 456 000a 04       		.byte	0x4
+ 457 000b 01       		.uleb128 0x1
+ 458 000c D8000000 		.4byte	.LASF33
+ 459 0010 0C       		.byte	0xc
+ 460 0011 DD010000 		.4byte	.LASF34
+ 461 0015 62000000 		.4byte	.LASF35
+ 462 0019 00000000 		.4byte	.Ldebug_ranges0+0
+ 463 001d 00000000 		.4byte	0
+ 464 0021 00000000 		.4byte	.Ldebug_line0
+ 465 0025 02       		.uleb128 0x2
+ 466 0026 01       		.byte	0x1
+ 467 0027 06       		.byte	0x6
+ 468 0028 21020000 		.4byte	.LASF0
+ 469 002c 03       		.uleb128 0x3
+ 470 002d 0E000000 		.4byte	.LASF3
+ 471 0031 02       		.byte	0x2
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 12
+
+
+ 472 0032 1D       		.byte	0x1d
+ 473 0033 37000000 		.4byte	0x37
+ 474 0037 02       		.uleb128 0x2
+ 475 0038 01       		.byte	0x1
+ 476 0039 08       		.byte	0x8
+ 477 003a 99000000 		.4byte	.LASF1
+ 478 003e 02       		.uleb128 0x2
+ 479 003f 02       		.byte	0x2
+ 480 0040 05       		.byte	0x5
+ 481 0041 F2010000 		.4byte	.LASF2
+ 482 0045 03       		.uleb128 0x3
+ 483 0046 71010000 		.4byte	.LASF4
+ 484 004a 02       		.byte	0x2
+ 485 004b 2B       		.byte	0x2b
+ 486 004c 50000000 		.4byte	0x50
+ 487 0050 02       		.uleb128 0x2
+ 488 0051 02       		.byte	0x2
+ 489 0052 07       		.byte	0x7
+ 490 0053 C5000000 		.4byte	.LASF5
+ 491 0057 02       		.uleb128 0x2
+ 492 0058 04       		.byte	0x4
+ 493 0059 05       		.byte	0x5
+ 494 005a 0C020000 		.4byte	.LASF6
+ 495 005e 03       		.uleb128 0x3
+ 496 005f 83010000 		.4byte	.LASF7
+ 497 0063 02       		.byte	0x2
+ 498 0064 41       		.byte	0x41
+ 499 0065 69000000 		.4byte	0x69
+ 500 0069 02       		.uleb128 0x2
+ 501 006a 04       		.byte	0x4
+ 502 006b 07       		.byte	0x7
+ 503 006c A7000000 		.4byte	.LASF8
+ 504 0070 02       		.uleb128 0x2
+ 505 0071 08       		.byte	0x8
+ 506 0072 05       		.byte	0x5
+ 507 0073 CF010000 		.4byte	.LASF9
+ 508 0077 02       		.uleb128 0x2
+ 509 0078 08       		.byte	0x8
+ 510 0079 07       		.byte	0x7
+ 511 007a A7010000 		.4byte	.LASF10
+ 512 007e 04       		.uleb128 0x4
+ 513 007f 04       		.byte	0x4
+ 514 0080 05       		.byte	0x5
+ 515 0081 696E7400 		.ascii	"int\000"
+ 516 0085 02       		.uleb128 0x2
+ 517 0086 04       		.byte	0x4
+ 518 0087 07       		.byte	0x7
+ 519 0088 9A010000 		.4byte	.LASF11
+ 520 008c 03       		.uleb128 0x3
+ 521 008d BE010000 		.4byte	.LASF12
+ 522 0091 03       		.byte	0x3
+ 523 0092 18       		.byte	0x18
+ 524 0093 2C000000 		.4byte	0x2c
+ 525 0097 03       		.uleb128 0x3
+ 526 0098 E9010000 		.4byte	.LASF13
+ 527 009c 03       		.byte	0x3
+ 528 009d 24       		.byte	0x24
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 13
+
+
+ 529 009e 45000000 		.4byte	0x45
+ 530 00a2 03       		.uleb128 0x3
+ 531 00a3 03020000 		.4byte	.LASF14
+ 532 00a7 03       		.byte	0x3
+ 533 00a8 30       		.byte	0x30
+ 534 00a9 5E000000 		.4byte	0x5e
+ 535 00ad 05       		.uleb128 0x5
+ 536 00ae 8E010000 		.4byte	.LASF15
+ 537 00b2 04       		.byte	0x4
+ 538 00b3 FD01     		.2byte	0x1fd
+ 539 00b5 69000000 		.4byte	0x69
+ 540 00b9 02       		.uleb128 0x2
+ 541 00ba 04       		.byte	0x4
+ 542 00bb 04       		.byte	0x4
+ 543 00bc 88000000 		.4byte	.LASF16
+ 544 00c0 02       		.uleb128 0x2
+ 545 00c1 08       		.byte	0x8
+ 546 00c2 04       		.byte	0x4
+ 547 00c3 7C010000 		.4byte	.LASF17
+ 548 00c7 02       		.uleb128 0x2
+ 549 00c8 01       		.byte	0x1
+ 550 00c9 08       		.byte	0x8
+ 551 00ca E4010000 		.4byte	.LASF18
+ 552 00ce 02       		.uleb128 0x2
+ 553 00cf 08       		.byte	0x8
+ 554 00d0 04       		.byte	0x4
+ 555 00d1 15020000 		.4byte	.LASF19
+ 556 00d5 02       		.uleb128 0x2
+ 557 00d6 04       		.byte	0x4
+ 558 00d7 07       		.byte	0x7
+ 559 00d8 C6010000 		.4byte	.LASF20
+ 560 00dc 06       		.uleb128 0x6
+ 561 00dd 04       		.byte	0x4
+ 562 00de E2000000 		.4byte	0xe2
+ 563 00e2 07       		.uleb128 0x7
+ 564 00e3 C7000000 		.4byte	0xc7
+ 565 00e7 08       		.uleb128 0x8
+ 566 00e8 A2000000 		.4byte	0xa2
+ 567 00ec 09       		.uleb128 0x9
+ 568 00ed 50000000 		.4byte	.LASF22
+ 569 00f1 01       		.byte	0x1
+ 570 00f2 14       		.byte	0x14
+ 571 00f3 00000000 		.4byte	.LFB36
+ 572 00f7 70000000 		.4byte	.LFE36-.LFB36
+ 573 00fb 01       		.uleb128 0x1
+ 574 00fc 9C       		.byte	0x9c
+ 575 00fd 28010000 		.4byte	0x128
+ 576 0101 0A       		.uleb128 0xa
+ 577 0102 3A020000 		.4byte	.LASF21
+ 578 0106 01       		.byte	0x1
+ 579 0107 16       		.byte	0x16
+ 580 0108 A2000000 		.4byte	0xa2
+ 581 010c 02       		.uleb128 0x2
+ 582 010d 91       		.byte	0x91
+ 583 010e 74       		.sleb128 -12
+ 584 010f 0B       		.uleb128 0xb
+ 585 0110 16000000 		.4byte	.LBB2
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 14
+
+
+ 586 0114 42000000 		.4byte	.LBE2-.LBB2
+ 587 0118 0C       		.uleb128 0xc
+ 588 0119 63617000 		.ascii	"cap\000"
+ 589 011d 01       		.byte	0x1
+ 590 011e 1A       		.byte	0x1a
+ 591 011f A2000000 		.4byte	0xa2
+ 592 0123 02       		.uleb128 0x2
+ 593 0124 91       		.byte	0x91
+ 594 0125 70       		.sleb128 -16
+ 595 0126 00       		.byte	0
+ 596 0127 00       		.byte	0
+ 597 0128 09       		.uleb128 0x9
+ 598 0129 18000000 		.4byte	.LASF23
+ 599 012d 01       		.byte	0x1
+ 600 012e 2E       		.byte	0x2e
+ 601 012f 00000000 		.4byte	.LFB37
+ 602 0133 2A000000 		.4byte	.LFE37-.LFB37
+ 603 0137 01       		.uleb128 0x1
+ 604 0138 9C       		.byte	0x9c
+ 605 0139 4C010000 		.4byte	0x14c
+ 606 013d 0D       		.uleb128 0xd
+ 607 013e 73747200 		.ascii	"str\000"
+ 608 0142 01       		.byte	0x1
+ 609 0143 2E       		.byte	0x2e
+ 610 0144 DC000000 		.4byte	0xdc
+ 611 0148 02       		.uleb128 0x2
+ 612 0149 91       		.byte	0x91
+ 613 014a 74       		.sleb128 -12
+ 614 014b 00       		.byte	0
+ 615 014c 0E       		.uleb128 0xe
+ 616 014d 00000000 		.4byte	.LASF36
+ 617 0151 01       		.byte	0x1
+ 618 0152 37       		.byte	0x37
+ 619 0153 00000000 		.4byte	.LFB38
+ 620 0157 1C000000 		.4byte	.LFE38-.LFB38
+ 621 015b 01       		.uleb128 0x1
+ 622 015c 9C       		.byte	0x9c
+ 623 015d 0F       		.uleb128 0xf
+ 624 015e 95010000 		.4byte	.LASF37
+ 625 0162 01       		.byte	0x1
+ 626 0163 3E       		.byte	0x3e
+ 627 0164 7E000000 		.4byte	0x7e
+ 628 0168 00000000 		.4byte	.LFB39
+ 629 016c 50010000 		.4byte	.LFE39-.LFB39
+ 630 0170 01       		.uleb128 0x1
+ 631 0171 9C       		.byte	0x9c
+ 632 0172 DC010000 		.4byte	0x1dc
+ 633 0176 0A       		.uleb128 0xa
+ 634 0177 FC010000 		.4byte	.LASF24
+ 635 017b 01       		.byte	0x1
+ 636 017c 4C       		.byte	0x4c
+ 637 017d DC010000 		.4byte	0x1dc
+ 638 0181 03       		.uleb128 0x3
+ 639 0182 91       		.byte	0x91
+ 640 0183 A87F     		.sleb128 -88
+ 641 0185 0B       		.uleb128 0xb
+ 642 0186 2A000000 		.4byte	.LBB3
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 15
+
+
+ 643 018a FE000000 		.4byte	.LBE3-.LBB3
+ 644 018e 0A       		.uleb128 0xa
+ 645 018f 29000000 		.4byte	.LASF25
+ 646 0193 01       		.byte	0x1
+ 647 0194 57       		.byte	0x57
+ 648 0195 97000000 		.4byte	0x97
+ 649 0199 02       		.uleb128 0x2
+ 650 019a 91       		.byte	0x91
+ 651 019b 76       		.sleb128 -10
+ 652 019c 0B       		.uleb128 0xb
+ 653 019d 8C000000 		.4byte	.LBB4
+ 654 01a1 96000000 		.4byte	.LBE4-.LBB4
+ 655 01a5 0A       		.uleb128 0xa
+ 656 01a6 31000000 		.4byte	.LASF26
+ 657 01aa 01       		.byte	0x1
+ 658 01ab 65       		.byte	0x65
+ 659 01ac A2000000 		.4byte	0xa2
+ 660 01b0 02       		.uleb128 0x2
+ 661 01b1 91       		.byte	0x91
+ 662 01b2 70       		.sleb128 -16
+ 663 01b3 0A       		.uleb128 0xa
+ 664 01b4 B9000000 		.4byte	.LASF27
+ 665 01b8 01       		.byte	0x1
+ 666 01b9 73       		.byte	0x73
+ 667 01ba A2000000 		.4byte	0xa2
+ 668 01be 02       		.uleb128 0x2
+ 669 01bf 91       		.byte	0x91
+ 670 01c0 68       		.sleb128 -24
+ 671 01c1 0B       		.uleb128 0xb
+ 672 01c2 A6000000 		.4byte	.LBB5
+ 673 01c6 1A000000 		.4byte	.LBE5-.LBB5
+ 674 01ca 0A       		.uleb128 0xa
+ 675 01cb 40000000 		.4byte	.LASF28
+ 676 01cf 01       		.byte	0x1
+ 677 01d0 6D       		.byte	0x6d
+ 678 01d1 A2000000 		.4byte	0xa2
+ 679 01d5 02       		.uleb128 0x2
+ 680 01d6 91       		.byte	0x91
+ 681 01d7 6C       		.sleb128 -20
+ 682 01d8 00       		.byte	0
+ 683 01d9 00       		.byte	0
+ 684 01da 00       		.byte	0
+ 685 01db 00       		.byte	0
+ 686 01dc 10       		.uleb128 0x10
+ 687 01dd C7000000 		.4byte	0xc7
+ 688 01e1 EC010000 		.4byte	0x1ec
+ 689 01e5 11       		.uleb128 0x11
+ 690 01e6 D5000000 		.4byte	0xd5
+ 691 01ea 3F       		.byte	0x3f
+ 692 01eb 00       		.byte	0
+ 693 01ec 12       		.uleb128 0x12
+ 694 01ed 8E000000 		.4byte	.LASF29
+ 695 01f1 01       		.byte	0x1
+ 696 01f2 0F       		.byte	0xf
+ 697 01f3 E7000000 		.4byte	0xe7
+ 698 01f7 05       		.uleb128 0x5
+ 699 01f8 03       		.byte	0x3
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 16
+
+
+ 700 01f9 00000000 		.4byte	echo_start
+ 701 01fd 12       		.uleb128 0x12
+ 702 01fe 47000000 		.4byte	.LASF30
+ 703 0202 01       		.byte	0x1
+ 704 0203 10       		.byte	0x10
+ 705 0204 E7000000 		.4byte	0xe7
+ 706 0208 05       		.uleb128 0x5
+ 707 0209 03       		.byte	0x3
+ 708 020a 00000000 		.4byte	echo_end
+ 709 020e 12       		.uleb128 0x12
+ 710 020f 66010000 		.4byte	.LASF31
+ 711 0213 01       		.byte	0x1
+ 712 0214 11       		.byte	0x11
+ 713 0215 1F020000 		.4byte	0x21f
+ 714 0219 05       		.uleb128 0x5
+ 715 021a 03       		.byte	0x3
+ 716 021b 00000000 		.4byte	edge_count
+ 717 021f 08       		.uleb128 0x8
+ 718 0220 8C000000 		.4byte	0x8c
+ 719 0224 12       		.uleb128 0x12
+ 720 0225 2D020000 		.4byte	.LASF32
+ 721 0229 01       		.byte	0x1
+ 722 022a 12       		.byte	0x12
+ 723 022b 1F020000 		.4byte	0x21f
+ 724 022f 05       		.uleb128 0x5
+ 725 0230 03       		.byte	0x3
+ 726 0231 00000000 		.4byte	measure_done
+ 727 0235 00       		.byte	0
+ 728              		.section	.debug_abbrev,"",%progbits
+ 729              	.Ldebug_abbrev0:
+ 730 0000 01       		.uleb128 0x1
+ 731 0001 11       		.uleb128 0x11
+ 732 0002 01       		.byte	0x1
+ 733 0003 25       		.uleb128 0x25
+ 734 0004 0E       		.uleb128 0xe
+ 735 0005 13       		.uleb128 0x13
+ 736 0006 0B       		.uleb128 0xb
+ 737 0007 03       		.uleb128 0x3
+ 738 0008 0E       		.uleb128 0xe
+ 739 0009 1B       		.uleb128 0x1b
+ 740 000a 0E       		.uleb128 0xe
+ 741 000b 55       		.uleb128 0x55
+ 742 000c 17       		.uleb128 0x17
+ 743 000d 11       		.uleb128 0x11
+ 744 000e 01       		.uleb128 0x1
+ 745 000f 10       		.uleb128 0x10
+ 746 0010 17       		.uleb128 0x17
+ 747 0011 00       		.byte	0
+ 748 0012 00       		.byte	0
+ 749 0013 02       		.uleb128 0x2
+ 750 0014 24       		.uleb128 0x24
+ 751 0015 00       		.byte	0
+ 752 0016 0B       		.uleb128 0xb
+ 753 0017 0B       		.uleb128 0xb
+ 754 0018 3E       		.uleb128 0x3e
+ 755 0019 0B       		.uleb128 0xb
+ 756 001a 03       		.uleb128 0x3
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 17
+
+
+ 757 001b 0E       		.uleb128 0xe
+ 758 001c 00       		.byte	0
+ 759 001d 00       		.byte	0
+ 760 001e 03       		.uleb128 0x3
+ 761 001f 16       		.uleb128 0x16
+ 762 0020 00       		.byte	0
+ 763 0021 03       		.uleb128 0x3
+ 764 0022 0E       		.uleb128 0xe
+ 765 0023 3A       		.uleb128 0x3a
+ 766 0024 0B       		.uleb128 0xb
+ 767 0025 3B       		.uleb128 0x3b
+ 768 0026 0B       		.uleb128 0xb
+ 769 0027 49       		.uleb128 0x49
+ 770 0028 13       		.uleb128 0x13
+ 771 0029 00       		.byte	0
+ 772 002a 00       		.byte	0
+ 773 002b 04       		.uleb128 0x4
+ 774 002c 24       		.uleb128 0x24
+ 775 002d 00       		.byte	0
+ 776 002e 0B       		.uleb128 0xb
+ 777 002f 0B       		.uleb128 0xb
+ 778 0030 3E       		.uleb128 0x3e
+ 779 0031 0B       		.uleb128 0xb
+ 780 0032 03       		.uleb128 0x3
+ 781 0033 08       		.uleb128 0x8
+ 782 0034 00       		.byte	0
+ 783 0035 00       		.byte	0
+ 784 0036 05       		.uleb128 0x5
+ 785 0037 16       		.uleb128 0x16
+ 786 0038 00       		.byte	0
+ 787 0039 03       		.uleb128 0x3
+ 788 003a 0E       		.uleb128 0xe
+ 789 003b 3A       		.uleb128 0x3a
+ 790 003c 0B       		.uleb128 0xb
+ 791 003d 3B       		.uleb128 0x3b
+ 792 003e 05       		.uleb128 0x5
+ 793 003f 49       		.uleb128 0x49
+ 794 0040 13       		.uleb128 0x13
+ 795 0041 00       		.byte	0
+ 796 0042 00       		.byte	0
+ 797 0043 06       		.uleb128 0x6
+ 798 0044 0F       		.uleb128 0xf
+ 799 0045 00       		.byte	0
+ 800 0046 0B       		.uleb128 0xb
+ 801 0047 0B       		.uleb128 0xb
+ 802 0048 49       		.uleb128 0x49
+ 803 0049 13       		.uleb128 0x13
+ 804 004a 00       		.byte	0
+ 805 004b 00       		.byte	0
+ 806 004c 07       		.uleb128 0x7
+ 807 004d 26       		.uleb128 0x26
+ 808 004e 00       		.byte	0
+ 809 004f 49       		.uleb128 0x49
+ 810 0050 13       		.uleb128 0x13
+ 811 0051 00       		.byte	0
+ 812 0052 00       		.byte	0
+ 813 0053 08       		.uleb128 0x8
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 18
+
+
+ 814 0054 35       		.uleb128 0x35
+ 815 0055 00       		.byte	0
+ 816 0056 49       		.uleb128 0x49
+ 817 0057 13       		.uleb128 0x13
+ 818 0058 00       		.byte	0
+ 819 0059 00       		.byte	0
+ 820 005a 09       		.uleb128 0x9
+ 821 005b 2E       		.uleb128 0x2e
+ 822 005c 01       		.byte	0x1
+ 823 005d 3F       		.uleb128 0x3f
+ 824 005e 19       		.uleb128 0x19
+ 825 005f 03       		.uleb128 0x3
+ 826 0060 0E       		.uleb128 0xe
+ 827 0061 3A       		.uleb128 0x3a
+ 828 0062 0B       		.uleb128 0xb
+ 829 0063 3B       		.uleb128 0x3b
+ 830 0064 0B       		.uleb128 0xb
+ 831 0065 27       		.uleb128 0x27
+ 832 0066 19       		.uleb128 0x19
+ 833 0067 11       		.uleb128 0x11
+ 834 0068 01       		.uleb128 0x1
+ 835 0069 12       		.uleb128 0x12
+ 836 006a 06       		.uleb128 0x6
+ 837 006b 40       		.uleb128 0x40
+ 838 006c 18       		.uleb128 0x18
+ 839 006d 9642     		.uleb128 0x2116
+ 840 006f 19       		.uleb128 0x19
+ 841 0070 01       		.uleb128 0x1
+ 842 0071 13       		.uleb128 0x13
+ 843 0072 00       		.byte	0
+ 844 0073 00       		.byte	0
+ 845 0074 0A       		.uleb128 0xa
+ 846 0075 34       		.uleb128 0x34
+ 847 0076 00       		.byte	0
+ 848 0077 03       		.uleb128 0x3
+ 849 0078 0E       		.uleb128 0xe
+ 850 0079 3A       		.uleb128 0x3a
+ 851 007a 0B       		.uleb128 0xb
+ 852 007b 3B       		.uleb128 0x3b
+ 853 007c 0B       		.uleb128 0xb
+ 854 007d 49       		.uleb128 0x49
+ 855 007e 13       		.uleb128 0x13
+ 856 007f 02       		.uleb128 0x2
+ 857 0080 18       		.uleb128 0x18
+ 858 0081 00       		.byte	0
+ 859 0082 00       		.byte	0
+ 860 0083 0B       		.uleb128 0xb
+ 861 0084 0B       		.uleb128 0xb
+ 862 0085 01       		.byte	0x1
+ 863 0086 11       		.uleb128 0x11
+ 864 0087 01       		.uleb128 0x1
+ 865 0088 12       		.uleb128 0x12
+ 866 0089 06       		.uleb128 0x6
+ 867 008a 00       		.byte	0
+ 868 008b 00       		.byte	0
+ 869 008c 0C       		.uleb128 0xc
+ 870 008d 34       		.uleb128 0x34
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 19
+
+
+ 871 008e 00       		.byte	0
+ 872 008f 03       		.uleb128 0x3
+ 873 0090 08       		.uleb128 0x8
+ 874 0091 3A       		.uleb128 0x3a
+ 875 0092 0B       		.uleb128 0xb
+ 876 0093 3B       		.uleb128 0x3b
+ 877 0094 0B       		.uleb128 0xb
+ 878 0095 49       		.uleb128 0x49
+ 879 0096 13       		.uleb128 0x13
+ 880 0097 02       		.uleb128 0x2
+ 881 0098 18       		.uleb128 0x18
+ 882 0099 00       		.byte	0
+ 883 009a 00       		.byte	0
+ 884 009b 0D       		.uleb128 0xd
+ 885 009c 05       		.uleb128 0x5
+ 886 009d 00       		.byte	0
+ 887 009e 03       		.uleb128 0x3
+ 888 009f 08       		.uleb128 0x8
+ 889 00a0 3A       		.uleb128 0x3a
+ 890 00a1 0B       		.uleb128 0xb
+ 891 00a2 3B       		.uleb128 0x3b
+ 892 00a3 0B       		.uleb128 0xb
+ 893 00a4 49       		.uleb128 0x49
+ 894 00a5 13       		.uleb128 0x13
+ 895 00a6 02       		.uleb128 0x2
+ 896 00a7 18       		.uleb128 0x18
+ 897 00a8 00       		.byte	0
+ 898 00a9 00       		.byte	0
+ 899 00aa 0E       		.uleb128 0xe
+ 900 00ab 2E       		.uleb128 0x2e
+ 901 00ac 00       		.byte	0
+ 902 00ad 3F       		.uleb128 0x3f
+ 903 00ae 19       		.uleb128 0x19
+ 904 00af 03       		.uleb128 0x3
+ 905 00b0 0E       		.uleb128 0xe
+ 906 00b1 3A       		.uleb128 0x3a
+ 907 00b2 0B       		.uleb128 0xb
+ 908 00b3 3B       		.uleb128 0x3b
+ 909 00b4 0B       		.uleb128 0xb
+ 910 00b5 27       		.uleb128 0x27
+ 911 00b6 19       		.uleb128 0x19
+ 912 00b7 11       		.uleb128 0x11
+ 913 00b8 01       		.uleb128 0x1
+ 914 00b9 12       		.uleb128 0x12
+ 915 00ba 06       		.uleb128 0x6
+ 916 00bb 40       		.uleb128 0x40
+ 917 00bc 18       		.uleb128 0x18
+ 918 00bd 9642     		.uleb128 0x2116
+ 919 00bf 19       		.uleb128 0x19
+ 920 00c0 00       		.byte	0
+ 921 00c1 00       		.byte	0
+ 922 00c2 0F       		.uleb128 0xf
+ 923 00c3 2E       		.uleb128 0x2e
+ 924 00c4 01       		.byte	0x1
+ 925 00c5 3F       		.uleb128 0x3f
+ 926 00c6 19       		.uleb128 0x19
+ 927 00c7 03       		.uleb128 0x3
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 20
+
+
+ 928 00c8 0E       		.uleb128 0xe
+ 929 00c9 3A       		.uleb128 0x3a
+ 930 00ca 0B       		.uleb128 0xb
+ 931 00cb 3B       		.uleb128 0x3b
+ 932 00cc 0B       		.uleb128 0xb
+ 933 00cd 27       		.uleb128 0x27
+ 934 00ce 19       		.uleb128 0x19
+ 935 00cf 49       		.uleb128 0x49
+ 936 00d0 13       		.uleb128 0x13
+ 937 00d1 11       		.uleb128 0x11
+ 938 00d2 01       		.uleb128 0x1
+ 939 00d3 12       		.uleb128 0x12
+ 940 00d4 06       		.uleb128 0x6
+ 941 00d5 40       		.uleb128 0x40
+ 942 00d6 18       		.uleb128 0x18
+ 943 00d7 9642     		.uleb128 0x2116
+ 944 00d9 19       		.uleb128 0x19
+ 945 00da 01       		.uleb128 0x1
+ 946 00db 13       		.uleb128 0x13
+ 947 00dc 00       		.byte	0
+ 948 00dd 00       		.byte	0
+ 949 00de 10       		.uleb128 0x10
+ 950 00df 01       		.uleb128 0x1
+ 951 00e0 01       		.byte	0x1
+ 952 00e1 49       		.uleb128 0x49
+ 953 00e2 13       		.uleb128 0x13
+ 954 00e3 01       		.uleb128 0x1
+ 955 00e4 13       		.uleb128 0x13
+ 956 00e5 00       		.byte	0
+ 957 00e6 00       		.byte	0
+ 958 00e7 11       		.uleb128 0x11
+ 959 00e8 21       		.uleb128 0x21
+ 960 00e9 00       		.byte	0
+ 961 00ea 49       		.uleb128 0x49
+ 962 00eb 13       		.uleb128 0x13
+ 963 00ec 2F       		.uleb128 0x2f
+ 964 00ed 0B       		.uleb128 0xb
+ 965 00ee 00       		.byte	0
+ 966 00ef 00       		.byte	0
+ 967 00f0 12       		.uleb128 0x12
+ 968 00f1 34       		.uleb128 0x34
+ 969 00f2 00       		.byte	0
+ 970 00f3 03       		.uleb128 0x3
+ 971 00f4 0E       		.uleb128 0xe
+ 972 00f5 3A       		.uleb128 0x3a
+ 973 00f6 0B       		.uleb128 0xb
+ 974 00f7 3B       		.uleb128 0x3b
+ 975 00f8 0B       		.uleb128 0xb
+ 976 00f9 49       		.uleb128 0x49
+ 977 00fa 13       		.uleb128 0x13
+ 978 00fb 3F       		.uleb128 0x3f
+ 979 00fc 19       		.uleb128 0x19
+ 980 00fd 02       		.uleb128 0x2
+ 981 00fe 18       		.uleb128 0x18
+ 982 00ff 00       		.byte	0
+ 983 0100 00       		.byte	0
+ 984 0101 00       		.byte	0
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 21
+
+
+ 985              		.section	.debug_aranges,"",%progbits
+ 986 0000 34000000 		.4byte	0x34
+ 987 0004 0200     		.2byte	0x2
+ 988 0006 00000000 		.4byte	.Ldebug_info0
+ 989 000a 04       		.byte	0x4
+ 990 000b 00       		.byte	0
+ 991 000c 0000     		.2byte	0
+ 992 000e 0000     		.2byte	0
+ 993 0010 00000000 		.4byte	.LFB36
+ 994 0014 70000000 		.4byte	.LFE36-.LFB36
+ 995 0018 00000000 		.4byte	.LFB37
+ 996 001c 2A000000 		.4byte	.LFE37-.LFB37
+ 997 0020 00000000 		.4byte	.LFB38
+ 998 0024 1C000000 		.4byte	.LFE38-.LFB38
+ 999 0028 00000000 		.4byte	.LFB39
+ 1000 002c 50010000 		.4byte	.LFE39-.LFB39
+ 1001 0030 00000000 		.4byte	0
+ 1002 0034 00000000 		.4byte	0
+ 1003              		.section	.debug_ranges,"",%progbits
+ 1004              	.Ldebug_ranges0:
+ 1005 0000 00000000 		.4byte	.LFB36
+ 1006 0004 70000000 		.4byte	.LFE36
+ 1007 0008 00000000 		.4byte	.LFB37
+ 1008 000c 2A000000 		.4byte	.LFE37
+ 1009 0010 00000000 		.4byte	.LFB38
+ 1010 0014 1C000000 		.4byte	.LFE38
+ 1011 0018 00000000 		.4byte	.LFB39
+ 1012 001c 50010000 		.4byte	.LFE39
+ 1013 0020 00000000 		.4byte	0
+ 1014 0024 00000000 		.4byte	0
+ 1015              		.section	.debug_line,"",%progbits
+ 1016              	.Ldebug_line0:
+ 1017 0000 C6010000 		.section	.debug_str,"MS",%progbits,1
+ 1017      02003E01 
+ 1017      00000201 
+ 1017      FB0E0D00 
+ 1017      01010101 
+ 1018              	.LASF36:
+ 1019 0000 74726967 		.ascii	"trigger_pulse\000"
+ 1019      6765725F 
+ 1019      70756C73 
+ 1019      6500
+ 1020              	.LASF3:
+ 1021 000e 5F5F7569 		.ascii	"__uint8_t\000"
+ 1021      6E74385F 
+ 1021      7400
+ 1022              	.LASF23:
+ 1023 0018 75617274 		.ascii	"uart_send_string\000"
+ 1023      5F73656E 
+ 1023      645F7374 
+ 1023      72696E67 
+ 1023      00
+ 1024              	.LASF25:
+ 1025 0029 74696D65 		.ascii	"timeout\000"
+ 1025      6F757400 
+ 1026              	.LASF26:
+ 1027 0031 70756C73 		.ascii	"pulse_duration\000"
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 22
+
+
+ 1027      655F6475 
+ 1027      72617469 
+ 1027      6F6E00
+ 1028              	.LASF28:
+ 1029 0040 70657269 		.ascii	"period\000"
+ 1029      6F6400
+ 1030              	.LASF30:
+ 1031 0047 6563686F 		.ascii	"echo_end\000"
+ 1031      5F656E64 
+ 1031      00
+ 1032              	.LASF22:
+ 1033 0050 54435057 		.ascii	"TCPWM_ISR_Handler\000"
+ 1033      4D5F4953 
+ 1033      525F4861 
+ 1033      6E646C65 
+ 1033      7200
+ 1034              	.LASF35:
+ 1035 0062 443A5C55 		.ascii	"D:\\UCU\\poc\\Lab7\\Lab_7_1\\Lab_7_1.cydsn\000"
+ 1035      43555C70 
+ 1035      6F635C4C 
+ 1035      6162375C 
+ 1035      4C61625F 
+ 1036              	.LASF16:
+ 1037 0088 666C6F61 		.ascii	"float\000"
+ 1037      7400
+ 1038              	.LASF29:
+ 1039 008e 6563686F 		.ascii	"echo_start\000"
+ 1039      5F737461 
+ 1039      727400
+ 1040              	.LASF1:
+ 1041 0099 756E7369 		.ascii	"unsigned char\000"
+ 1041      676E6564 
+ 1041      20636861 
+ 1041      7200
+ 1042              	.LASF8:
+ 1043 00a7 6C6F6E67 		.ascii	"long unsigned int\000"
+ 1043      20756E73 
+ 1043      69676E65 
+ 1043      6420696E 
+ 1043      7400
+ 1044              	.LASF27:
+ 1045 00b9 64697374 		.ascii	"distance_cm\000"
+ 1045      616E6365 
+ 1045      5F636D00 
+ 1046              	.LASF5:
+ 1047 00c5 73686F72 		.ascii	"short unsigned int\000"
+ 1047      7420756E 
+ 1047      7369676E 
+ 1047      65642069 
+ 1047      6E7400
+ 1048              	.LASF33:
+ 1049 00d8 474E5520 		.ascii	"GNU C11 5.4.1 20160609 (release) [ARM/embedded-5-br"
+ 1049      43313120 
+ 1049      352E342E 
+ 1049      31203230 
+ 1049      31363036 
+ 1050 010b 616E6368 		.ascii	"anch revision 237715] -mcpu=cortex-m0 -mthumb -g -O"
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 23
+
+
+ 1050      20726576 
+ 1050      6973696F 
+ 1050      6E203233 
+ 1050      37373135 
+ 1051 013e 30202D66 		.ascii	"0 -ffunction-sections -ffat-lto-objects\000"
+ 1051      66756E63 
+ 1051      74696F6E 
+ 1051      2D736563 
+ 1051      74696F6E 
+ 1052              	.LASF31:
+ 1053 0166 65646765 		.ascii	"edge_count\000"
+ 1053      5F636F75 
+ 1053      6E7400
+ 1054              	.LASF4:
+ 1055 0171 5F5F7569 		.ascii	"__uint16_t\000"
+ 1055      6E743136 
+ 1055      5F7400
+ 1056              	.LASF17:
+ 1057 017c 646F7562 		.ascii	"double\000"
+ 1057      6C6500
+ 1058              	.LASF7:
+ 1059 0183 5F5F7569 		.ascii	"__uint32_t\000"
+ 1059      6E743332 
+ 1059      5F7400
+ 1060              	.LASF15:
+ 1061 018e 75696E74 		.ascii	"uint32\000"
+ 1061      333200
+ 1062              	.LASF37:
+ 1063 0195 6D61696E 		.ascii	"main\000"
+ 1063      00
+ 1064              	.LASF11:
+ 1065 019a 756E7369 		.ascii	"unsigned int\000"
+ 1065      676E6564 
+ 1065      20696E74 
+ 1065      00
+ 1066              	.LASF10:
+ 1067 01a7 6C6F6E67 		.ascii	"long long unsigned int\000"
+ 1067      206C6F6E 
+ 1067      6720756E 
+ 1067      7369676E 
+ 1067      65642069 
+ 1068              	.LASF12:
+ 1069 01be 75696E74 		.ascii	"uint8_t\000"
+ 1069      385F7400 
+ 1070              	.LASF20:
+ 1071 01c6 73697A65 		.ascii	"sizetype\000"
+ 1071      74797065 
+ 1071      00
+ 1072              	.LASF9:
+ 1073 01cf 6C6F6E67 		.ascii	"long long int\000"
+ 1073      206C6F6E 
+ 1073      6720696E 
+ 1073      7400
+ 1074              	.LASF34:
+ 1075 01dd 6D61696E 		.ascii	"main.c\000"
+ 1075      2E6300
+ 1076              	.LASF18:
+ARM GAS  C:\Users\Admin\AppData\Local\Temp\ccKHPHgt.s 			page 24
+
+
+ 1077 01e4 63686172 		.ascii	"char\000"
+ 1077      00
+ 1078              	.LASF13:
+ 1079 01e9 75696E74 		.ascii	"uint16_t\000"
+ 1079      31365F74 
+ 1079      00
+ 1080              	.LASF2:
+ 1081 01f2 73686F72 		.ascii	"short int\000"
+ 1081      7420696E 
+ 1081      7400
+ 1082              	.LASF24:
+ 1083 01fc 62756666 		.ascii	"buffer\000"
+ 1083      657200
+ 1084              	.LASF14:
+ 1085 0203 75696E74 		.ascii	"uint32_t\000"
+ 1085      33325F74 
+ 1085      00
+ 1086              	.LASF6:
+ 1087 020c 6C6F6E67 		.ascii	"long int\000"
+ 1087      20696E74 
+ 1087      00
+ 1088              	.LASF19:
+ 1089 0215 6C6F6E67 		.ascii	"long double\000"
+ 1089      20646F75 
+ 1089      626C6500 
+ 1090              	.LASF0:
+ 1091 0221 7369676E 		.ascii	"signed char\000"
+ 1091      65642063 
+ 1091      68617200 
+ 1092              	.LASF32:
+ 1093 022d 6D656173 		.ascii	"measure_done\000"
+ 1093      7572655F 
+ 1093      646F6E65 
+ 1093      00
+ 1094              	.LASF21:
+ 1095 023a 696E7472 		.ascii	"intr\000"
+ 1095      00
+ 1096              		.ident	"GCC: (GNU Tools for ARM Embedded Processors) 5.4.1 20160609 (release) [ARM/embedded-5-bran

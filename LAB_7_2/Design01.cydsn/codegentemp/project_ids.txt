@@ -1,0 +1,6 @@
+D:\UCU\POC\PSoC_Projects_Embedded\PSoC_LAB2\LAB2_Sensors\Design01.cydsn\Design01.cyprj|1433c527-1b7e-4ad0-a3ed-106972aae406
+D:\PSoc\PSoC Creator\4.4\PSoC Creator\psoc\content\default\CyAnnotationLibrary\CyAnnotationLibrary.cylib\CyAnnotationLibrary.cyprj|191da4d3-9b79-4bbb-bdb1-336857a8d888
+C:\Users\Lenovo\Documents\PSoC Creator\4.4\Downloads ( 4.4).cylib\Downloads ( 4.4).cyprj|23e7a615-ba73-4aa7-9346-f4e90b3419f5
+D:\PSoc\PSoC Creator\4.4\PSoC Creator\psoc\content\cycomponentlibraryupdates\CyComponentLibraryUpdates.cylib\CyComponentLibraryUpdates.cyprj|b3351508-c243-4c24-aa8f-a911535ce8da
+D:\PSoc\PSoC Creator\4.4\PSoC Creator\psoc\content\cycomponentlibrary\CyComponentLibrary.cylib\CyComponentLibrary.cyprj|de955a33-9d17-45ae-a0ff-ef7e53039275
+D:\PSoc\PSoC Creator\4.4\PSoC Creator\psoc\content\cyprimitives\CyPrimitives.cylib\CyPrimitives.cyprj|8960e74e-8480-47be-b2ca-c2811c5660ba
